@@ -1,16 +1,27 @@
-# Real photos in "How it works" (house walkthrough)
+# Real photos in "How it works" (house and land steps)
 
-All are from Unsplash under the Unsplash License (free for commercial use, no permission or credit required; credit kept here as a courtesy). They load from the Unsplash image CDN (images.unsplash.com), which Unsplash allows.
+All are from Unsplash under the Unsplash License (free for commercial use, no permission or credit required; credit kept here as a courtesy). They load from the Unsplash image CDN (images.unsplash.com), which Unsplash allows. They are stock photos of typical properties, not any seller's property.
+
+## House
 
 | Key | Used for | Unsplash page |
 |---|---|---|
 | house | Step 1, tell us about the house | https://unsplash.com/photos/qSrddr4pRV8 |
-| front | Outside: front of the house | https://unsplash.com/photos/Ny6ZtbducqU |
-| side | Outside: sides and back | https://unsplash.com/photos/x1rFTWcXoOc |
-| found | Outside: where the walls meet the ground | https://unsplash.com/photos/rNjJ21_5FO0 |
-| yard | Outside: yard, driveway and fence | https://unsplash.com/photos/3WvOuqnqQ0M |
-| ac | Big-ticket items: AC unit outside | https://unsplash.com/photos/gSvCiyLnCeU |
+| front | Photo: front of the house | https://unsplash.com/photos/Ny6ZtbducqU |
+| back | Photo: back of the house and the roof | https://unsplash.com/photos/KtWkdDTYVIQ |
+| ac | Photo: AC unit sticker | https://unsplash.com/photos/gSvCiyLnCeU |
+| wh | Photo: water heater label | https://unsplash.com/photos/C-oYJoIfgCs |
+| kitchen | Photo: kitchen | https://unsplash.com/photos/wiHuYH4qpaw |
+| bath | Photo: main bathroom | https://unsplash.com/photos/kDtuOUIkwrk |
+| worst | Photo: the worst problem | https://unsplash.com/photos/CNkOUScVCqE |
 | laptop | Written offer by email (your agreement is drawn on its screen) | https://unsplash.com/photos/OOHsoUNRxt8 |
-| showing | One showing | https://unsplash.com/photos/uYDzLqT5tQU |
-| keys | Title company closes and pays you | https://unsplash.com/photos/bqUZEAeWuok |
-| end | Closing, end of walkthrough | https://unsplash.com/photos/ph6qQVK00n0 |
+| showing | One showing | https://unsplash.com/photos/IkxFWIhUJZo |
+| desk | Title company pays you (example closing statement drawn on top) | https://unsplash.com/photos/VnK5iT01HYQ |
+
+## Land
+
+| Key | Used for | Unsplash page |
+|---|---|---|
+| taxbill | Parcel number from the tax bill | https://unsplash.com/photos/8XrYtOYQDRU |
+| road | Optional photo: road frontage | https://unsplash.com/photos/_YYoMqvNGao |
+| aerial | Builder check | https://unsplash.com/photos/6QBrwJ5j2TI |
