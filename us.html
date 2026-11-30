@@ -12,7 +12,7 @@
 <link rel="canonical" href="https://hearthacre.netlify.app/us.html">
 <link rel="icon" href="logo.svg">
 <link rel="apple-touch-icon" href="icon-180.png">
-<link rel="preload" href="fonts/Manrope.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/InstrumentSerif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Manrope.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/InstrumentSerif.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/InstrumentSerif-Italic.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 
 @font-face{font-family:"Fraunces";src:url(fonts/Fraunces.woff2) format("woff2");font-weight:100 900;font-display:swap}
@@ -597,6 +597,39 @@ main.wrap{max-width:none;padding:0}
 .x-pay-card p{display:none}
 .x-card-how{margin:14px 0 0 -42px}.x-card-how .x-how summary{text-align:center}
 @media(max-width:900px){.x-card-how{margin-left:-34px}}
+.x-fs-seg{position:absolute;width:4px;border-radius:4px;background:#DCCFB9;overflow:hidden;pointer-events:none}
+.x-fs-seg i{position:absolute;inset:0;background:linear-gradient(var(--ember2),var(--ember));border-radius:4px;transform:scaleY(0);transform-origin:top;will-change:transform}
+.x-fs-badge .ok{fill:none;stroke:var(--bone);stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round;opacity:0;transition:opacity .25s}
+.x-fs.done .x-fs-badge .num{opacity:0}.x-fs.done .x-fs-badge .ok{opacity:1}.x-fs.done .x-fs-badge circle{fill:var(--ember2)}.x-fs.done .x-fs-badge .arc{fill:var(--ember2)}
+.x-fs-stack{display:flex;flex-direction:column;gap:var(--gap)}.x-fs-stack:after{content:"";display:block;flex:none;height:calc(var(--gap) * .6);margin-top:calc(var(--gap) * -1)}
+.x-fs-stack>.x-card{margin:0}
+.x-ft-top{display:flex;justify-content:space-between;align-items:flex-start;gap:32px 48px;flex-wrap:wrap}
+.x-ft-brand p{margin:0;max-width:34ch}
+.x-ft-contact{display:flex;flex-direction:column;align-items:flex-end;gap:2px;text-align:right}
+.x-foot .x-ft-contact a{margin:0;white-space:nowrap;color:#fff;font-weight:600}
+.x-ft-contact span{font-size:13px;margin-top:4px}
+.x-ft-nav{display:flex;flex-wrap:nowrap;justify-content:flex-start;gap:12px 40px;margin-top:40px;padding-top:22px;border-top:1px solid rgba(243,235,221,.12);white-space:nowrap}
+.x-foot .x-ft-nav a{display:inline-block;margin:0;font-weight:600;font-size:14.5px}
+.x-foot .legal{margin-top:22px}
+@media(max-width:900px){.x-ft-nav{justify-content:space-between}.x-foot{padding-top:56px;padding-bottom:calc(100px + env(safe-area-inset-bottom))}.x-ft-top{flex-direction:column}.x-ft-contact{align-items:flex-start;text-align:left}
+ .x-foot .x-ft-contact a{min-height:0;padding:6px 0}
+ .x-ft-nav{gap:0;margin-top:28px}.x-foot .x-ft-nav a{font-size:13.5px;padding:12px 0;min-height:44px}.x-ft-nav .x-ft-wide,.x-ft-nav a[href="#intake"]{display:none!important}}
+
+#faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;font-size:20px!important;line-height:1.3;color:var(--pine)}
+#faq summary::-webkit-details-marker{display:none}
+#faq summary:after{content:"+";flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--bone);color:var(--ember2);font:500 20px/1 var(--sans)}
+#faq details[open] summary:after{content:"\2212"}
+#faq details p{margin:0 0 18px;color:var(--ink2);font-size:15.5px;line-height:1.6;max-width:62ch}
+@media(max-width:600px){#faq summary{font-size:18px!important;padding:14px 0}}
+.x-quick{display:flex;gap:8px;max-width:520px;background:#fff;border-radius:999px;padding:6px;box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.x-quick input{flex:1;min-width:0;border:0;background:transparent;font:500 16px var(--sans);color:var(--ink);padding:0 18px;outline:none}
+.x-quick input::placeholder{color:#7a7368}
+.x-quick:focus-within{box-shadow:0 0 0 3px rgba(242,201,182,.8),0 18px 40px rgba(0,0,0,.25)}
+.x-quick .x-btn{flex:none;padding:15px 22px}
+.x-quick-alt{margin:14px 0 0;font-size:14.5px;color:rgba(243,235,221,.85)}.x-quick-alt a{color:#fff;font-weight:700;white-space:nowrap}
+@media(max-width:600px){.x-quick .x-btn{padding:14px 16px;font-size:15px}.x-quick input{padding:0 12px;font-size:16px}}
+.x-hero .x-quick-alt{font-size:14.5px;margin:14px 0 0;opacity:.9}
+@media(max-width:600px){.x-hero .x-facts{display:grid!important;grid-template-columns:1fr 1fr;gap:18px 16px}.x-hero .x-facts div b{font-size:24px!important}}
 </style>
 </head>
 <body>
@@ -610,7 +643,8 @@ main.wrap{max-width:none;padding:0}
  <div class="x-kick">Texas houses and land · Direct buyer</div>
  <h1>Sell your house <em>as is</em>, on your timeline.</h1>
  <p>Hearth Acre Investments makes direct cash offers on houses and land. No repairs, no open houses, no agent commissions. You get a clear written offer, and a local title company handles the closing.</p>
- <div class="x-cta"><a class="x-btn pri" href="#intake">Get my written offer</a><a class="x-btn ghost" href="tel:+17139791939">Call (713) 979-1939</a></div>
+ <form class="x-quick" id="quick" novalidate><input id="q_addr" aria-label="Property address" placeholder="Property address" autocomplete="street-address" enterkeyhint="go"><button class="x-btn pri" type="submit">Get my offer</button></form>
+ <p class="x-quick-alt">Takes about 2 minutes. No obligation. Or call <a href="tel:+17139791939">(713) 979-1939</a></p>
  <div class="x-facts"><div><b>Any condition</b><span>We buy as is</span></div><div><b>$0</b><span>Commissions or fees to you</span></div><div><b>Your date</b><span>Close fast or wait for you</span></div><div><b>Title company</b><span>Holds the money and closes</span></div></div>
 </div></header>
 
@@ -972,6 +1006,7 @@ var steps=[].slice.call(f.querySelectorAll("fieldset[data-s]")),bars=[].slice.ca
 var box=document.getElementById("intake");
 function openIntake(){box.classList.add("open");box.scrollIntoView({behavior:"smooth",block:"start"})}
 document.querySelectorAll('a[href="#intake"],.x-open-intake').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();path("seller");openIntake()})});
+var qf=document.getElementById("quick");if(qf)qf.addEventListener("submit",function(e){e.preventDefault();var v=document.getElementById("q_addr").value.trim(),t=document.getElementById("i_addr");if(t&&v)t.value=v;path("seller");openIntake()});
 function show(i){cur=i;steps.forEach(function(s,k){s.hidden=k!==i});bars.forEach(function(b,k){b.classList.toggle("on",k<=i)});back.style.visibility=i?"visible":"hidden";go.textContent=i<steps.length-1?"Next":"Send and see my best option";err.textContent=""}
 function valid(i){var bad=null;steps[i].querySelectorAll("input[required],select[required]").forEach(function(el){if(!bad&&!el.checkValidity())bad=el});
  if(bad){err.textContent=bad.type==="checkbox"?"Please check the consent box to continue.":bad.type==="radio"?"Please pick one option for each question.":"Please fill in the highlighted field.";try{bad.focus()}catch(x){}return false}return true}
@@ -1107,7 +1142,7 @@ if(start==="investor"||location.hash==="#jv-form"||location.hash==="#investors")
           <div class="chips"><label><input type="radio" name="buys" value="Houses" required><span>Houses</span></label><label><input type="radio" name="buys" value="Land"><span>Land</span></label><label><input type="radio" name="buys" value="Both"><span>Both</span></label></div></div>
         <div class="q"><span class="lab">Where? <span class="opt">(pick any)</span></span>
           <div class="chips"><label><input type="checkbox" name="areas" value="Harris (Houston)"><span>Harris (Houston)</span></label><label><input type="checkbox" name="areas" value="Fort Bend"><span>Fort Bend</span></label><label><input type="checkbox" name="areas" value="Dallas"><span>Dallas</span></label><label><input type="checkbox" name="areas" value="Tarrant (Fort Worth)"><span>Tarrant (Fort Worth)</span></label><label><input type="checkbox" name="areas" value="Montgomery"><span>Montgomery</span></label><label><input type="checkbox" name="areas" value="Brazoria"><span>Brazoria</span></label><label><input type="checkbox" name="areas" value="Galveston"><span>Galveston</span></label><label><input type="checkbox" name="areas" value="Liberty"><span>Liberty</span></label><label><input type="checkbox" name="areas" value="Memphis, TN"><span>Memphis, TN</span></label></div>
-          <input type="text" name="areas_other" aria-label="Other counties, states or ZIP codes" placeholder="Other counties, states or ZIP codes" style="margin-top:8px"></div>
+          <input type="text" name="areas_other" aria-label="Other counties, states or ZIP codes" placeholder="Other areas or ZIP codes" style="margin-top:8px"></div>
         <div class="row2"><div class="q"><label for="b_min">Price from</label><input type="text" id="b_min" name="price_min" inputmode="decimal" placeholder="$"></div><div class="q"><label for="b_max">Price to</label><input type="text" id="b_max" name="price_max" inputmode="decimal" placeholder="$"></div></div>
         <div class="q"><label for="b_box">Lot size or house type</label><input type="text" id="b_box" name="buy_box" placeholder="e.g. 3-bed rehabs, duplex, triplex or quad, or 1-5 acre lots"></div>
         <div class="row2"><div class="q"><label for="b_fund">How you close</label><select id="b_fund" name="funding"><option>Cash</option><option>Hard money</option><option>Conventional</option><option>Other</option></select></div>
@@ -1173,12 +1208,11 @@ if(start==="investor"||location.hash==="#jv-form"||location.hash==="#investors")
 </div></div>
 
 <footer class="x-foot"><div class="x-wrap">
- <div class="cols">
-  <div><div class="word">Hearth Acre</div><p style="margin:0 0 14px">Direct cash offers on Texas houses and land. Memphis through our partner.</p></div>
-  <div><h3>Sellers</h3><a href="#intake">Get an offer</a><a href="#walkthrough">How it works</a><a href="#compare">Direct vs. listing</a><a href="#faq">Questions</a></div>
-  <div><h3>Buyers</h3><a href="#buyers">Join the buyer list</a><a href="#call">Book a call</a><a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2C4FbECRCxpdXcLfS-ZB-AIjnsZOc_wJasEbG3u9xP2TXT-FCHi1SOdl2EU3ahB-eqiyxtremK" target="_blank" rel="noopener">Video walkthrough</a></div>
-  <div><h3>Contact</h3><a href="tel:+17139791939">(713) 979-1939</a><a href="mailto:hearthacreinvestments@gmail.com">hearthacreinvestments@gmail.com</a><span>Text or call, 9 AM to 9 PM Central</span></div>
+ <div class="x-ft-top">
+  <div class="x-ft-brand"><div class="word">Hearth Acre</div><p>Direct cash offers on Texas houses and land. Memphis through our partner.</p></div>
+  <div class="x-ft-contact"><a href="tel:+17139791939">(713) 979-1939</a><a href="mailto:hearthacreinvestments@gmail.com">hearthacreinvestments@gmail.com</a><span>Text or call, 9 AM to 9 PM Central</span></div>
  </div>
+ <nav class="x-ft-nav" aria-label="Footer"><a href="#intake">Get an offer</a><a href="#walkthrough">How it works</a><a href="#compare">Compare</a><a href="#faq">FAQ</a><a href="#buyers">Buyers</a><a href="#call">Book a call</a><a class="x-ft-wide" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2C4FbECRCxpdXcLfS-ZB-AIjnsZOc_wJasEbG3u9xP2TXT-FCHi1SOdl2EU3ahB-eqiyxtremK" target="_blank" rel="noopener">Video walkthrough</a></nav>
  <div class="legal">© 2026 Hearth Acre Investments · Thiep Weang, real estate investor. We buy as a principal and do not list properties. We make offers to buy, and we may assign our purchase contract to another buyer for a fee. Nothing on this page is a public offer of any property. Photos are illustrative. <a href="privacy.html">Privacy and consent</a> · Reply STOP to any text to opt out.</div>
 </div></footer>
 
@@ -1234,6 +1268,12 @@ function flow(root){
  var ovs={};[].forEach.call(stage.querySelectorAll("[data-ov]"),function(o){ovs[o.dataset.ov]=o});
  var vf=stage.querySelector(".x-vf"),chip=stage.querySelector(".x-vf-chip"),fn=stage.querySelector(".x-fn"),ft=stage.querySelector(".x-ft");
  var loaded=false,last="";
+ rail.style.display="none";
+ var segs=steps.map(function(s,i){if(i===steps.length-1)return null;var d=document.createElement("div");d.className="x-fs-seg";d.setAttribute("aria-hidden","true");d.innerHTML="<i></i>";s.appendChild(d);return d});
+ steps.forEach(function(s){var sv=s.querySelector(".x-fs-badge svg");if(sv&&!sv.querySelector(".ok")){var ns="http://www.w3.org/2000/svg",pth=document.createElementNS(ns,"path");pth.setAttribute("class","ok");pth.setAttribute("d","M31.5,46.5 l6,6 l11,-12");sv.appendChild(pth)}});
+ var GAP=12;
+ function layout(){if(root.offsetParent===null)return;steps.forEach(function(s,i){var d=segs[i];if(!d)return;var b=s.querySelector(".x-fs-badge").getBoundingClientRect(),n=steps[i+1].querySelector(".x-fs-badge").getBoundingClientRect(),sr=s.getBoundingClientRect();
+  var top=b.top+b.height*.83+GAP,bot=n.top+n.height*.05-GAP;d.style.top=(top-sr.top)+"px";d.style.height=Math.max(0,bot-top)+"px";d.style.left=(b.left+b.width/2-2-sr.left)+"px"})}
  function load(){if(loaded)return;loaded=true;for(var k in imgs){var im=imgs[k];if(im.dataset.src){im.src=im.dataset.src;im.removeAttribute("data-src")}}}
  function px(v){var d=document.createElement("div");d.style.cssText="position:absolute;visibility:hidden;height:"+v;root.appendChild(d);var h=d.offsetHeight;d.remove();return h}
  function compute(){
@@ -1242,11 +1282,10 @@ function flow(root){
   for(var i=0;i<steps.length;i++){if(steps[i].getBoundingClientRect().top<=T)si=i}
   var cards=[].slice.call(steps[si].querySelectorAll(".x-card"));
   for(var j=0;j<cards.length;j++){if(cards[j].getBoundingClientRect().top<=st+j*12+3)k=j}
-  var lr=list.getBoundingClientRect(),rr=rail.getBoundingClientRect();
-  fill.style.height=Math.max(0,Math.min(rr.height,T-rr.top))+"px";
+  segs.forEach(function(d){if(!d)return;var r=d.getBoundingClientRect();d.firstChild.style.transform="scaleY("+(r.height?Math.max(0,Math.min(1,(T-r.top)/r.height)):0)+")"});
   var key=si+":"+k;if(key===last)return;last=key;
   steps.forEach(function(s,x){s.classList.toggle("on",x===si);s.classList.toggle("done",x<si);
-   [].forEach.call(s.querySelectorAll(".x-card"),function(c,y){c.classList.toggle("on",x===si&&y===k);c.classList.toggle("done",x<si||(x===si&&y<k))})});
+   [].forEach.call(s.querySelectorAll(".x-card"),function(c,y){c.classList.toggle("on",x===si&&y===k);c.classList.toggle("done",x<si||(x===si&&y<=k))})});
   var c=cards[k],want=c.dataset.img;
   for(var q in imgs)imgs[q].classList.toggle("on",q===want);
   for(var o in ovs)ovs[o].classList.toggle("on",o===c.dataset.ov);
@@ -1257,12 +1296,14 @@ function flow(root){
   if(bb&&!bb.classList.contains("on")){tb.forEach(function(x){x.classList.toggle("on",x===bb);x.setAttribute("aria-selected",x===bb)});var P=bb.closest(".x-tl");P.querySelectorAll(".x-tl-p").forEach(function(p){p.hidden=p.dataset.tlp!==bb.dataset.tli})}
  }
  var rq=0;function on(){if(rq)return;rq=requestAnimationFrame(function(){rq=0;compute()})}
+ layout();if("ResizeObserver" in window)new ResizeObserver(function(){layout();on()}).observe(list);
+ root.addEventListener("toggle",function(){layout();on()},true);
  if("IntersectionObserver" in window){new IntersectionObserver(function(es){if(es[0].isIntersecting)load()},{rootMargin:"1500px 0px"}).observe(root)}else load();
- window.addEventListener("scroll",on,{passive:true});window.addEventListener("resize",function(){last="";on()});
- document.addEventListener("click",function(e){if(e.target.closest&&e.target.closest("[data-kind]")){setTimeout(function(){load();last="";compute()},60)}});
+ window.addEventListener("scroll",on,{passive:true});window.addEventListener("resize",function(){last="";layout();on()});
+ document.addEventListener("click",function(e){if(e.target.closest&&e.target.closest("[data-kind]")){setTimeout(function(){load();last="";layout();compute()},60)}});
  compute();
- root._c=function(){last="";compute()};
- root._go=function(i){var s=steps[i];if(s)window.scrollTo({top:s.getBoundingClientRect().top+scrollY-px("var(--st)")+10,behavior:"smooth"})};
+ 
+ root._c=function(){layout();last="";compute()};root._go=function(i){var s=steps[i];if(s)window.scrollTo({top:s.getBoundingClientRect().top+scrollY-px("var(--st)")+10,behavior:"smooth"})};
 }
 document.querySelectorAll(".x-flow").forEach(flow);
 })();
