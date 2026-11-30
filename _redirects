@@ -1,0 +1,2 @@
+# Serve the main page at the root with a real 301 (forced, since index.html also exists as a fallback)
+/   /us.html   301!
