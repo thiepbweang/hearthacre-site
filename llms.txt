@@ -1,0 +1,28 @@
+# Hearth Acre Investments
+
+> Hearth Acre Investments is a real estate investor run by Thiep Weang. It makes direct, written cash offers on houses in Texas (Houston and Dallas-Fort Worth first), Memphis, Tennessee (through a local partner) and Billings, Montana, and on land in Liberty County and Southeast Texas and in Flathead County, Montana. It buys as a principal, not as an agent: no commissions, no listing fees, no repairs, and a local title company closes and pays the seller.
+
+## Key facts
+
+- Business name: Hearth Acre Investments
+- Owner: Thiep Weang, real estate investor
+- Phone and text: (713) 979-1939, 9 AM to 9 PM Central
+- Email: hearthacreinvestments@gmail.com
+- Website: https://hearthacre.netlify.app/us.html
+- Buys: single-family houses in any condition; vacant land and acreage
+- Areas served: Houston and Harris, Fort Bend, Montgomery and Brazoria counties; Dallas-Fort Worth; the rest of Texas; Liberty County and Southeast Texas land; Memphis and Shelby County, TN through a partner; Billings and Yellowstone County, MT houses; Flathead County, MT land
+- Situations: inherited houses and probate, behind on property taxes, facing foreclosure, major repairs needed, tired landlords, unused land
+- Process: seller shares a few photos and answers a short form; Hearth Acre sends a written offer by email; one showing at a time the seller picks; a local title company closes on the seller's chosen date
+- Fees: no commissions or listing fees; who pays closing costs is written in the offer before signing
+- Disclosure: Hearth Acre may assign its purchase contract to another buyer, such as a builder, for a fee, and says so in writing (in Texas per Occupations Code 1101.0045; in Tennessee per its 2025 wholesaling law). The seller's price stays the contract price.
+
+## Pages
+
+- [Home](https://hearthacre.netlify.app/us.html): how it works, situations, where we buy, FAQ
+- [Get a written offer](https://hearthacre.netlify.app/offer.html): the offer form
+- [Book a call or video walkthrough](https://hearthacre.netlify.app/book.html)
+- [Selling in Texas](https://hearthacre.netlify.app/texas.html)
+- [Selling in Tennessee](https://hearthacre.netlify.app/tennessee.html)
+- [Selling in Montana](https://hearthacre.netlify.app/montana.html)
+- [Buyers and builders list](https://hearthacre.netlify.app/us.html#buyers)
+- [Privacy and consent](https://hearthacre.netlify.app/privacy)
