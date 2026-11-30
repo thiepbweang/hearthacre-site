@@ -24,11 +24,12 @@ function recommend(){var t=val("timeline"),c=val("condition"),sig=val("signers")
  if(rough||pref==="In-person visit"){r.k="visit";r.h="Best next step: one in-person walkthrough";r.p="Big repairs are hard to judge from photos. We set one visit at a time that works for you, then send a written offer. You do not clean or fix anything first.";r.steps=["We call you to set the visit","One walkthrough, about 30 minutes","Written offer, then you pick the closing date"];r.cta=[["Call (713) 979-1939","tel:+17139791939"]];return r}
  if(urgent){r.k="fast";r.h="Best next step: a fast written cash offer";r.p="You need this handled soon. We review your details and recent sales nearby and aim to call you with a number quickly. A local title company handles the paperwork and the money, and you pick the closing date.";r.steps=["We review your photos and nearby sales","We call with your number, usually within a day","Simple agreement, title company, your closing date"];r.cta=[["Book a 30-min video walkthrough",BOOK],["Call now: (713) 979-1939","tel:+17139791939"]];return r}
  r.k="video";r.h="Best next step: a 30-minute video walkthrough";r.p="Show us the house on a video call from your phone. It is the fastest way to a written offer without anyone coming over.";r.steps=["Pick a time for the video call","We look at recent sales nearby","Written offer; you decide"];r.cta=[["Pick a time for the video call",BOOK]];return r}
-f.addEventListener("submit",function(e){e.preventDefault();if(!valid(cur))return;if(cur<steps.length-1){show(cur+1);window.scrollTo({top:box.getBoundingClientRect().top+scrollY-90,behavior:"smooth"});return}
+f.addEventListener("submit",function(e){e.preventDefault();if(!valid(cur))return;if(cur===1)lead();if(cur<steps.length-1){show(cur+1);window.scrollTo({top:box.getBoundingClientRect().top+scrollY-90,behavior:"smooth"});return}
  var r=recommend();f.querySelector('[name="recommended_path"]').value=r.k;f.querySelector('[name="submitted_at"]').value=new Date().toISOString();f.querySelector('[name="source_link"]').value=location.search;
  var fd=new FormData(f);pics.forEach(function(b,i){fd.set("photo"+(i+1),b,"photo"+(i+1)+".jpg")});
  go.disabled=true;go.textContent="Sending...";
  fetch("/",{method:"POST",body:fd}).then(function(res){if(!res.ok)throw 0;done(r)}).catch(function(){go.disabled=false;go.textContent="Send and see my best option";err.textContent="That did not send. Please try again, or text (713) 979-1939."})});
+var leadSent=false;function lead(){if(leadSent)return;leadSent=true;try{var fd=new FormData();fd.append("form-name","seller-lead");["property_type","property","city","state","name","phone","email","consent_contact","consent_automated","consent_version"].forEach(function(n){fd.append(n,val(n))});fd.append("page",location.pathname+location.search);fetch("/",{method:"POST",body:fd}).catch(function(){})}catch(x){}}
 function esc(x){return String(x).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function done(r){f.hidden=true;var o=document.getElementById("i_result");o.hidden=false;
  o.innerHTML='<div class="x-kick">Got it, thank you</div><h3>'+esc(r.h)+'</h3><p>'+esc(r.p)+'</p>'+(r.steps.length?'<ol class="x-rsteps">'+r.steps.map(function(s){return "<li>"+esc(s)+"</li>"}).join("")+'</ol>':"")+'<div class="x-cta">'+r.cta.map(function(c,i){return '<a class="x-btn '+(i?"line":"pri")+'" href="'+esc(c[1])+'"'+(c[1].indexOf("http")===0?' target="_blank" rel="noopener"':"")+'>'+esc(c[0])+'</a>'}).join("")+'</div><p class="x-fine">Thiep will reach out at the number you gave, 9 AM to 9 PM Central. Reply STOP anytime.</p>';
@@ -36,7 +37,7 @@ function done(r){f.hidden=true;var o=document.getElementById("i_result");o.hidde
 show(0);
 openIntake();
 var q=new URLSearchParams(location.search),MK={tx:"Texas",texas:"Texas",tn:"Tennessee",tennessee:"Tennessee",mt:"Montana",montana:"Montana"};
-var st=MK[(q.get("market")||"").toLowerCase()];if(st){var sel=f.querySelector('[name="state"]');if(sel)sel.value=st}
+var st=MK[(q.get("market")||box.getAttribute("data-market")||"").toLowerCase()];if(st){var sel=f.querySelector('[name="state"]');if(sel)sel.value=st}
 var ad=q.get("addr");if(ad){var t=document.getElementById("i_addr");if(t)t.value=ad.slice(0,200)}
-var kd=(q.get("kind")||"").toLowerCase();if(kd){var r=f.querySelector('input[name="property_type"][value="'+(kd==="land"?"Land":"House")+'"]');if(r)r.checked=true}
+var kd=(q.get("kind")||box.getAttribute("data-kind")||"").toLowerCase();if(kd){var r=f.querySelector('input[name="property_type"][value="'+(kd==="land"?"Land":"House")+'"]');if(r)r.checked=true}
 })();

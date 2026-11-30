@@ -1,6 +1,6 @@
 # Hearth Acre Investments
 
-> Hearth Acre Investments is a real estate investor run by Thiep Weang. It makes direct, written cash offers on houses in Texas (Houston and Dallas-Fort Worth first), Memphis, Tennessee (through a local partner) and Billings, Montana, and on land in Liberty County and Southeast Texas and in Flathead County, Montana. It buys as a principal, not as an agent: no commissions, no listing fees, no repairs, and a local title company closes and pays the seller.
+> Hearth Acre Investments is a real estate investor run by Thiep Weang. It makes direct, written cash offers on houses in Texas (Houston and Dallas-Fort Worth first), Memphis, Tennessee (through a local partner) and Billings, Montana, and on land in Liberty County and Southeast Texas, around Memphis (Shelby, Fayette and Tipton counties) and in Flathead County, Montana. It buys as a principal, not as an agent: no commissions, no listing fees, no repairs, and a local title company closes and pays the seller.
 
 ## Key facts
 
@@ -18,11 +18,14 @@
 
 ## Pages
 
-- [Home](https://hearthacre.netlify.app/us.html): how it works, situations, where we buy, FAQ
-- [Get a written offer](https://hearthacre.netlify.app/offer.html): the offer form
+- [Home](https://hearthacre.netlify.app/us.html)
+- [Get a written offer](https://hearthacre.netlify.app/offer.html)
+- [How it works](https://hearthacre.netlify.app/how-it-works.html)
+- [Where we buy](https://hearthacre.netlify.app/where-we-buy.html): [Texas houses](https://hearthacre.netlify.app/texas-houses.html), [Texas land](https://hearthacre.netlify.app/texas-land.html), [Tennessee houses](https://hearthacre.netlify.app/tennessee-houses.html), [Tennessee land](https://hearthacre.netlify.app/tennessee-land.html), [Montana houses](https://hearthacre.netlify.app/montana-houses.html), [Montana land](https://hearthacre.netlify.app/montana-land.html)
+- [Reasons to sell](https://hearthacre.netlify.app/reasons-to-sell.html)
+- [Selling direct vs. listing](https://hearthacre.netlify.app/why-direct.html)
+- [About Thiep Weang](https://hearthacre.netlify.app/about.html)
+- [FAQ](https://hearthacre.netlify.app/faq.html)
+- [Investors, builders and buyers](https://hearthacre.netlify.app/investors.html)
 - [Book a call or video walkthrough](https://hearthacre.netlify.app/book.html)
-- [Selling in Texas](https://hearthacre.netlify.app/texas.html)
-- [Selling in Tennessee](https://hearthacre.netlify.app/tennessee.html)
-- [Selling in Montana](https://hearthacre.netlify.app/montana.html)
-- [Buyers and builders list](https://hearthacre.netlify.app/us.html#buyers)
 - [Privacy and consent](https://hearthacre.netlify.app/privacy)
