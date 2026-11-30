@@ -17,17 +17,18 @@
 <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-<div class="x-nav" id="xnav"><div class="x-wrap">
+<header class="x-nav" id="xnav"><div class="x-wrap">
  <a class="x-brand" href="#top"><img src="logo.svg" alt=""><div><b>Hearth Acre</b><small>Investments</small></div></a>
- <nav><a href="reasons-to-sell.html">Reasons to sell</a><a href="how-it-works.html">How it works</a><a href="where-we-buy.html">Where we buy</a><a href="why-direct.html">Why direct</a><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="investors.html">Investors</a></nav>
- <a class="x-btn pri" href="offer.html">Get my offer</a>
-</div></div>
+ <nav aria-label="Main"><a href="how-it-works.html">How it works</a><a href="where-we-buy.html">Where we buy</a><a href="reasons-to-sell.html">Reasons to sell</a><a href="why-direct.html">Why sell direct</a><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="investors.html">Investors</a></nav>
+ <a class="x-btn pri" href="offer.html">Get my cash offer</a>
+</div></header>
+<main id="main">
 
 <header class="x-hero" id="top"><div class="bg"></div><div class="x-wrap">
  <div class="x-kick">Houses and land · Texas, Tennessee, Montana</div>
- <h1>Sell your house <em>as is</em>, on your timeline.</h1>
+ <h1>Sell your house or land <em>as is</em>, on your timeline.</h1>
  <p>Hearth Acre Investments makes direct cash offers on houses and land. No repairs, no open houses, no agent commissions. You get a clear written offer, and a local title company handles the closing.</p>
- <form class="x-quick" id="quick" novalidate><input id="q_addr" aria-label="Property address" placeholder="Property address" autocomplete="street-address" enterkeyhint="go"><button class="x-btn pri" type="submit">Get my offer</button></form>
+ <form class="x-quick" id="quick" novalidate><input id="q_addr" aria-label="Property address" placeholder="Property address" autocomplete="street-address" enterkeyhint="go"><button class="x-btn pri" type="submit">Get my cash offer</button></form>
  <p class="x-quick-alt">Takes about 2 minutes. No obligation. Or call <a href="tel:+17139791939">(713) 979-1939</a></p>
  <div class="x-facts"><div><b>Any condition</b><span>We buy as is</span></div><div><b>$0</b><span>Commissions or fees to you</span></div><div><b>Your date</b><span>Close fast or wait for you</span></div><div><b>Title company</b><span>Holds the money and closes</span></div></div>
 </div></header>
@@ -64,7 +65,7 @@
  </div>
  <div class="x-path-pane" data-pane="investor" hidden>
   <div class="x-inv">
-   <div class="x-panel"><h3>Buyers and builders</h3><p>Get our deals first. Tell us your areas, price range, beds, rehab level, duplex, triplex or quad, and how fast you close. We send only deals that match.</p><div class="x-cta"><a class="x-btn pri" href="#buyers">Join the buyer list</a><a class="x-btn line" href="book.html">Book a 15-min call</a></div></div>
+   <div class="x-panel"><h3>Buyers and builders</h3><p>Get our deals first. Tell us your areas, price range, beds, rehab level, duplex, triplex or quad, and how fast you close. We send only deals that match.</p><div class="x-cta"><a class="x-btn pri" href="#buyers">Join the buyer list</a><a class="x-btn line" href="book.html">Book a 15-minute call</a></div></div>
    <div class="x-panel"><h3>Joint ventures with investors</h3><p>Have a deal under contract, or buyers for ours? We split the net assignment fee under one written agreement (HA-JV-1) signed before any address is shared.</p>
     <div class="x-split"><div><small>You bring the deal</small><strong>50 / 50</strong><span>You hold the contract and the seller relationship. We bring the buyers, marketing and closing work.</span></div><div><small>We bring the deal</small><strong>50 / 50</strong><span>We hold the contract and the seller relationship. You bring the buyer who closes.</span></div></div>
     <a class="x-btn pri" href="#jv-form">Send a deal or ask for the agreement</a></div>
@@ -194,7 +195,7 @@
    <div class="x-fs-badge" aria-hidden="true"><svg viewBox="0 0 80 80"><defs><path id="arch1" d="M9,44 A31,31 0 0 1 71,44"/></defs><text class="arc"><textPath href="#arch1" startOffset="50%" text-anchor="middle">STEP 1</textPath></text><circle cx="40" cy="46" r="20"/><text class="num" x="40" y="53" text-anchor="middle">1</text></svg></div>
    <div class="x-fs-head"><small class="x-day">Day 1</small><h3>Tell us about the house</h3><p>A few quick questions by form, text or call. No wrong answers, and answering does not commit you to anything.</p></div>
    <div class="x-fs-stack"><div class="x-card" style="--i:0" data-img="house" data-cap="A few questions about the house"><i class="x-chk" aria-hidden="true"></i><b>Answer a few questions</b><span>Form, text or call, whichever is easiest.</span><ul class="x-qlist"><li>Why you are selling, and by when</li><li>Who is on the title</li><li>Roughly what is owed</li><li>Empty, rented or lived in</li><li>What needs fixing</li></ul></div></div>
-   <div class="x-fs-more"><a class="x-btn pri x-open-intake" href="offer.html">Answer the questions</a></div>
+   <div class="x-fs-more"><a class="x-btn pri x-open-intake" href="offer.html">Start the questions</a></div>
   </li><li class="x-fs" data-shots="1" data-cap="Photos of the outside">
    <div class="x-fs-badge" aria-hidden="true"><svg viewBox="0 0 80 80"><defs><path id="arch2" d="M9,44 A31,31 0 0 1 71,44"/></defs><text class="arc"><textPath href="#arch2" startOffset="50%" text-anchor="middle">STEP 2</textPath></text><circle cx="40" cy="46" r="20"/><text class="num" x="40" y="53" text-anchor="middle">2</text></svg></div>
    <div class="x-fs-head"><small class="x-day">Day 1</small><h3>Two photos of the outside</h3><p>Phone photos are fine.</p></div>
@@ -265,7 +266,7 @@
 </div></div>
 <div data-kpane="house"><div class="x-tl" data-tl="house"><div class="x-tl-bar" role="tablist" aria-label="Timeline"><button type="button" role="tab" class="x-tl-i on" data-tli="0" data-step="0" aria-selected="true"><small>Day 1</small><b>Photos and a few questions</b></button><button type="button" role="tab" class="x-tl-i" data-tli="1" data-step="4" aria-selected="false"><small>Days 1 to 2</small><b>Written offer by email</b></button><button type="button" role="tab" class="x-tl-i" data-tli="2" data-step="4" aria-selected="false"><small>Day 3 or when you are ready</small><b>You sign online</b></button><button type="button" role="tab" class="x-tl-i" data-tli="3" data-step="5" aria-selected="false"><small>Week 1 to 2</small><b>One showing</b></button><button type="button" role="tab" class="x-tl-i" data-tli="4" data-step="6" aria-selected="false"><small>Weeks 1 to 6</small><b>Title company checks everything</b></button><button type="button" role="tab" class="x-tl-i" data-tli="5" data-step="6" aria-selected="false"><small>Closing day</small><b>Sign and get paid</b></button></div><div class="x-tl-panels"><div class="x-tl-p" data-tlp="0"><div class="x-tl-ph"><small>Day 1</small><b>Photos and a few questions</b></div><div class="x-tl-g"><div><span>What happens</span><p>You send photos of the outside, each room, and the AC, water heater and panel labels, then answer a few questions about the house and your timeline.</p></div><div><span>What you need</span><p>Your phone, the address, who is on the title.</p></div><div><span>Helpful tip</span><p>Do it in daylight with the lights on. Blurry is fine; missing rooms are not.</p></div></div></div><div class="x-tl-p" data-tlp="1" hidden><div class="x-tl-ph"><small>Days 1 to 2</small><b>Written offer by email</b></div><div class="x-tl-g"><div><span>What happens</span><p>We compare your photos and answers with recent sales nearby and email a clear cash number plus the purchase agreement.</p></div><div><span>What you need</span><p>Nothing. Read it when you are ready.</p></div><div><span>Helpful tip</span><p>Call or text with any question. Asking does not commit you to anything.</p></div></div></div><div class="x-tl-p" data-tlp="2" hidden><div class="x-tl-ph"><small>Day 3 or when you are ready</small><b>You sign online</b></div><div class="x-tl-g"><div><span>What happens</span><p>If the offer works for you, you sign online. You get a copy right away and a plain-English disclosure first.</p></div><div><span>What you need</span><p>Everyone on the title signs (spouse too, if it is a homestead).</p></div><div><span>Helpful tip</span><p>Not sure everyone can sign? Tell us early; the title company can often help.</p></div></div></div><div class="x-tl-p" data-tlp="3" hidden><div class="x-tl-ph"><small>Week 1 to 2</small><b>One showing</b></div><div class="x-tl-g"><div><span>What happens</span><p>A buyer or an inspector visits once, at a time you pick. No open houses.</p></div><div><span>What you need</span><p>Utilities on, and a way in (you, a neighbour or a lockbox).</p></div><div><span>Helpful tip</span><p>Leave the house as it is. No cleaning needed.</p></div></div></div><div class="x-tl-p" data-tlp="4" hidden><div class="x-tl-ph"><small>Weeks 1 to 6</small><b>Title company checks everything</b></div><div class="x-tl-g"><div><span>What happens</span><p>The title company checks ownership, orders payoffs for any mortgage, liens or back taxes, and prepares the closing papers.</p></div><div><span>What you need</span><p>Answer a few emails from the title company; ID when they ask.</p></div><div><span>Helpful tip</span><p>Back taxes and liens are paid from the sale money at closing.</p></div></div></div><div class="x-tl-p" data-tlp="5" hidden><div class="x-tl-ph"><small>Closing day</small><b>Sign and get paid</b></div><div class="x-tl-g"><div><span>What happens</span><p>You sign the deed with the title company (in person or with a mobile notary) and are paid by check or wire.</p></div><div><span>What you need</span><p>Photo ID, keys, garage openers.</p></div><div><span>Helpful tip</span><p>You pick the date. About 30 to 45 days is typical; faster if title is clean.</p></div></div></div></div></div>
  </div>
- <div class="x-panel x-offer-cta reveal" id="intake"><div><div class="x-kick">Ready when you are</div><h3>Get your written offer</h3><p>About 2 minutes. A few questions and your photos if you have them. No obligation and no fees.</p></div><div class="x-cta"><a class="x-btn pri" href="offer.html">Get my written offer</a><a class="x-btn line" href="book.html">Book a 15-min call</a></div></div>
+ <div class="x-panel x-offer-cta reveal" id="intake"><div><div class="x-kick">Ready when you are</div><h3>Get your written offer</h3><p>About 2 minutes. A few questions and your photos if you have them. No obligation and no fees.</p></div><div class="x-cta"><a class="x-btn pri" href="offer.html">Get my written offer</a><a class="x-btn line" href="book.html">Book a 15-minute call</a></div></div>
  </div>
  <p class="x-fine">Photos: stock photos of typical properties, not a real property or listing. Closing numbers shown are an example. We buy as a principal and may assign our purchase contract to another buyer, as disclosed in writing.</p>
 </div></section>
@@ -358,7 +359,7 @@ if(start==="investor"||location.hash==="#jv-form"||location.hash==="#investors")
   <div class="x-kick reveal">Meet the buyer</div>
   <p class="x-quote reveal">"You deal with one person from the first message to the closing table. If we can't help, I'll tell you straight."</p>
   <p class="x-lede reveal">Hearth Acre Investments is run by Thiep Weang. We buy as a principal, not as an agent, so no commission comes out of your price and the offer you get is the offer in writing.</p>
-  <div class="x-cta reveal" style="margin-top:28px"><a class="x-btn pri" href="offer.html">Get my offer</a><a class="x-btn line" href="book.html">Book a 15-min call</a><a class="x-btn line" href="book.html?type=video">Book a video walkthrough</a></div>
+  <div class="x-cta reveal" style="margin-top:28px"><a class="x-btn pri" href="offer.html">Get my cash offer</a><a class="x-btn line" href="book.html">Book a 15-minute call</a><a class="x-btn line" href="book.html?type=video">Book a video walkthrough</a></div>
  </div>
 </div></section>
 
@@ -376,7 +377,7 @@ if(start==="investor"||location.hash==="#jv-form"||location.hash==="#investors")
 
 
 <div class="x-forms x-sec"><div class="x-wrap">
-<main class="wrap">
+<div class="wrap">
   
 
   
@@ -425,7 +426,7 @@ if(start==="investor"||location.hash==="#jv-form"||location.hash==="#investors")
   </section>
 
   <section id="offer" hidden>
-    <h2>Get an offer</h2>
+    <h2>Get my cash offer</h2>
     <form class="form" name="offer" method="POST" action="thanks.html" data-netlify="true" netlify-honeypot="bot-field" data-steps="3">
       <input type="hidden" name="form-name" value="offer">
       <input type="hidden" name="consent_version" value="Hearth Acre consent v2 2026-10-01">
@@ -456,12 +457,12 @@ if(start==="investor"||location.hash==="#jv-form"||location.hash==="#investors")
         <label class="consent"><input type="checkbox" name="consent_contact" value="yes" required><span>I agree that Thiep Weang (Hearth Acre Investments) may call or text me at the number above about my property. Consent isn't required to sell. I can say or reply STOP anytime.</span></label>
       </fieldset>
       <div class="err" role="alert"></div>
-      <div class="nav"><button type="button" class="back">Back</button><button type="submit" class="go">Get my offer</button></div>
+      <div class="nav"><button type="button" class="back">Back</button><button type="submit" class="go">Get my cash offer</button></div>
     </form>
   </section>
 
   
-</main>
+</div>
 </div></div>
 
 <div class="x-band reveal"><div class="bg"></div><div class="in">
@@ -471,16 +472,17 @@ if(start==="investor"||location.hash==="#jv-form"||location.hash==="#investors")
  <div class="x-cta"><a class="x-btn pri" href="offer.html">Get my written offer</a><a class="x-btn ghost" href="sms:+17139791939">Text us</a></div>
 </div></div>
 
+</main>
 <footer class="x-foot"><div class="x-wrap">
  <div class="x-ft-top">
   <div class="x-ft-brand"><div class="word">Hearth Acre</div><p>Direct cash offers on houses in <a href="texas-houses.html">Texas</a>, <a href="tennessee-houses.html">Tennessee</a> and <a href="montana-houses.html">Montana</a>, and on land in all three.</p></div>
   <div class="x-ft-contact"><a href="tel:+17139791939">(713) 979-1939</a><a href="mailto:hearthacreinvestments@gmail.com">hearthacreinvestments@gmail.com</a><span>Text or call, 9 AM to 9 PM Central</span></div>
  </div>
- <nav class="x-ft-nav" aria-label="Footer"><a href="reasons-to-sell.html" class="x-ft-wide">Reasons to sell</a><a href="how-it-works.html">How it works</a><a href="where-we-buy.html">Where we buy</a><a href="why-direct.html" class="x-ft-wide">Why direct</a><a href="faq.html">FAQ</a><a href="investors.html">Investors</a><a href="book.html">Book a call</a></nav>
+ <nav class="x-ft-nav" aria-label="Footer"><a href="reasons-to-sell.html" class="x-ft-wide">Reasons to sell</a><a href="how-it-works.html">How it works</a><a href="where-we-buy.html">Where we buy</a><a href="why-direct.html" class="x-ft-wide">Why sell direct</a><a href="faq.html">FAQ</a><a href="investors.html">Investors</a><a href="book.html">Book a call</a></nav>
  <div class="legal">© 2026 Hearth Acre Investments · Thiep Weang, real estate investor. We buy as a principal and do not list properties. We make offers to buy, and we may assign our purchase contract to another buyer for a fee. Nothing on this page is a public offer of any property. Photos are illustrative. <a href="privacy.html">Privacy and consent</a> · Reply STOP to any text to opt out.</div>
 </div></footer>
 
-<div class="x-mbar"><a class="x-btn pri" href="offer.html">Get offer</a><a class="x-btn line" style="background:#fff" href="tel:+17139791939">Call</a></div>
+<div class="x-mbar"><a class="x-btn pri" href="offer.html">Get my offer</a><a class="x-btn line" style="background:#fff" href="tel:+17139791939">Call</a></div>
 <script src="js/site.js"></script>
 <script>
 /* Public contacts. Leave "" to hide a button. */
