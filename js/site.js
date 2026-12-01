@@ -21,3 +21,6 @@ b.addEventListener("click",function(){var o=panel.hidden;panel.hidden=!o;b.setAt
 panel.addEventListener("click",function(e){if(e.target.closest("a")){panel.hidden=true;b.setAttribute("aria-expanded","false");document.getElementById("xnav").classList.remove("menu-open")}})})();
 /* Premium check marks: draw an SVG tick inside every step checkbox */
 (function(){var t='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 12.6l3.7 3.7 7.4-8.1"/></svg>';document.querySelectorAll(".x-chk").forEach(function(i){if(!i.firstChild)i.innerHTML=t})})();
+/* Load the assistant after the page is idle so it never slows the first paint */
+(function(){function go(){if(document.querySelector('script[src="js/chat.js"]'))return;var s=document.createElement("script");s.src="js/chat.js";s.defer=true;document.body.appendChild(s)}
+if("requestIdleCallback"in window)requestIdleCallback(go,{timeout:2500});else setTimeout(go,1500)})();
