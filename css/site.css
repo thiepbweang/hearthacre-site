@@ -917,3 +917,37 @@ select{-webkit-appearance:none;appearance:none;padding-right:42px;background:#ff
 .x-plain{list-style:none;padding:0;margin:0}.x-plain li{padding:14px 0;border-bottom:1px solid var(--line);font-size:16.5px;line-height:1.55;color:var(--ink2)}.x-plain b{color:var(--pine)}
 @media(max-width:860px){.x-sample{grid-template-columns:1fr;gap:26px}}
 @media(max-width:560px){#situations .x-grid3{grid-template-columns:1fr 1fr;gap:10px}#situations .x-card{padding:16px 14px}#situations .x-card .ic{display:none}#situations .x-card h3{font-size:19px;line-height:1.15;margin:0 0 6px}#situations .x-card p{font-size:13.5px;line-height:1.45;margin:0}}
+
+/* Dashes fill one by one (z, 2026-12-01): each dash is its own element and turns orange as you scroll past it */
+.x-fs-seg{background:none!important;-webkit-mask:none!important;mask:none!important;width:5px;overflow:visible}
+.x-fs-seg i{display:none}
+.x-fs-seg b{display:block;height:10px;margin:0 0 7px;border-radius:3px;background:#CDBEA5;transition:background-color .3s ease,transform .3s ease}
+.x-fs-seg b.lit{background:var(--ember);transform:scaleX(1.25)}
+@media(prefers-reduced-motion:reduce){.x-fs-seg b{transition:none}}
+/* Sticker close-ups sit low on the right, clear of the "Photo 1 of 2" tag at the top and the caption at the bottom */
+.x-zoom{top:auto;right:6%;bottom:25%;width:40%}
+@media(max-width:900px){.x-zoom{top:auto;right:5%;bottom:27%;width:44%}}
+/* Narrow phones and folded foldables (about 280-420px): smaller labels so the photo tag, sticker close-up and caption never overlap */
+@media(max-width:420px){
+ .x-zoom{width:42%;bottom:31%;right:6%}
+ .x-zoom span{display:none}
+ .x-zoom img{border-width:2px;border-radius:6px}
+ .x-flow-stage .x-vf-chip{font-size:11px;padding:4px 9px;top:8px}
+ .x-flow-stage .x-walk-cap{font-size:12px;padding:5px 9px;left:6px;right:6px;bottom:6px;gap:7px}
+}
+@media(max-width:330px){.x-flow-stage .x-vf-chip{font-size:10px;max-width:86%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.x-flow-stage .x-walk-cap{font-size:11px}}
+@media(max-width:420px){.x-zoom{width:38%;bottom:34%}}
+/* Folded foldables and very small phones (under 360px): smaller logo so the Back and Menu buttons both fit */
+@media(max-width:360px){.x-brand{gap:7px}.x-brand img{width:32px;height:32px}.x-brand .x-word{height:18px}.x-menu{margin-left:6px}}
+.x-menu,#xnav [data-back]{flex:none}
+.x-brand{min-width:0}
+main a[href^="mailto:"]{overflow-wrap:anywhere}
+@media(max-width:360px){.x-nav .x-back{padding:4px;gap:0}.x-back i{width:28px;height:28px}.x-menu{width:40px;height:40px}}
+/* Under 380px (folded foldables, small phones): the address box and its button stack, so the address has room */
+@media(max-width:380px){
+ .x-quick{flex-direction:column;border-radius:20px;padding:8px}
+ .x-quick input{padding:12px 12px;min-height:44px}
+ .x-quick .x-btn{justify-content:center}
+ .x-mbar .x-btn{font-size:14px;padding-left:10px;padding-right:10px;white-space:nowrap}
+}
+.x-foot .x-ft-contact a{overflow-wrap:anywhere;white-space:normal}
