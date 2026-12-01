@@ -34,3 +34,7 @@ All are from Unsplash under the Unsplash License (free for commercial use, no pe
 | mt_house | Montana houses | https://unsplash.com/photos/Exo0AZAyeM8 |
 | mt_land | Montana land, Montana page header | https://unsplash.com/photos/soKh_WqNQ3k |
 - Tennessee land card (tennessee-land, where-we-buy): Unsplash photo-1684596739776-33ece767ca53, Unsplash License
+
+## Sample documents (img/docs)
+
+Drawn for this site (SVG), not photos: written offer, settlement statement, wire notice, tax bill and AC / water heater sticker close-ups. Every one is marked SAMPLE and uses made-up names, numbers and companies.
