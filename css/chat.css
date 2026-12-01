@@ -57,3 +57,10 @@
 .hc-fab{width:56px;padding:0;justify-content:center}
 .hc-fab span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 @media(min-width:1600px){.hc-fab{width:auto;padding:0 22px 0 18px}.hc-fab span{position:static;width:auto;height:auto;overflow:visible;clip:auto}}
+
+/* Round logo in the chat header */
+.hc-av{background:none;box-shadow:none}
+.hc-av img{width:38px;height:38px;border-radius:50%}
+/* Open chat sits above the bottom-of-screen bar (Netlify's badge) instead of under it, and is a bit smaller */
+.hc-panel{bottom:84px;height:min(560px,calc(100vh - 190px))}
+@media(max-width:700px){.hc-panel{bottom:76px;height:min(540px,calc(100dvh - 160px))}}

@@ -863,3 +863,40 @@ select{-webkit-appearance:none;appearance:none;padding-right:42px;background:#ff
 @media(max-width:1240px){.x-nav .x-wrap>.x-btn.pri{margin-left:auto}.x-nav .x-menu{margin-left:8px}}
 @media(max-width:900px){.x-nav .x-wrap>.x-back{margin-left:auto}.x-subpage .x-nav .x-wrap>.x-btn.pri{margin-left:0}}
 @media(max-width:900px){.x-nav .x-wrap>.x-btn.pri{display:none}.x-nav .x-menu{margin-left:auto}.x-nav .x-back~.x-menu{margin-left:8px}}
+
+/* New logo (2026-12): round house mark + curved caps wordmark */
+.x-brand img{border-radius:50%}
+.x-brand .x-word{display:block;height:30px;aspect-ratio:720/171;background:currentColor;-webkit-mask:url(../img/wordmark-light.svg) center/contain no-repeat;mask:url(../img/wordmark-light.svg) center/contain no-repeat}
+.x-foot img.word{display:block;width:auto;height:46px;margin-bottom:14px}
+@media(max-width:420px){.x-brand .x-word{height:25px}}
+/* How it works on phones: the photo always stays above the stacked step cards */
+.x-flow-stagewrap{z-index:30}
+/* Use the stable viewport height so the orange progress line doesn't jump when the phone's address bar hides or shows */
+@supports(height:1svh){.x-flow{--gap:30svh}@media(max-width:900px){.x-flow{--gap:26svh}}}
+
+/* How it works: dashed connector between steps. It fills with a short animation when a step is done, instead of following every scroll frame (that looked jittery on phones). */
+.x-fs-seg{-webkit-mask:repeating-linear-gradient(to bottom,#000 0 8px,transparent 8px 15px);mask:repeating-linear-gradient(to bottom,#000 0 8px,transparent 8px 15px);border-radius:0}
+.x-fs-seg i{border-radius:0;transition:transform .8s cubic-bezier(.4,0,.2,1)}
+.x-fs.done .x-fs-seg i{transform:scaleY(1)}
+@media(prefers-reduced-motion:reduce){.x-fs-seg i{transition:none}}
+/* Dashed line, clearer: wider dashes, darker track, and the orange fills while you read a step */
+.x-fs-seg{width:5px;background:#CDBEA5;-webkit-mask:repeating-linear-gradient(to bottom,#000 0 10px,transparent 10px 17px);mask:repeating-linear-gradient(to bottom,#000 0 10px,transparent 10px 17px)}
+.x-fs-seg i{background:var(--ember);transition:transform 1.1s cubic-bezier(.4,0,.2,1)}
+.x-fs.on .x-fs-seg i{transform:scaleY(1)}
+/* Sample documents (img/docs): written offer on the laptop, settlement statement and wire on the desk, tax bill for land */
+.x-scr-doc{padding:0;gap:0;background:#5f6368;overflow:hidden;display:block;padding:2.2cqh 3cqw 0}
+.x-scr-pdf{display:block;width:100%;height:auto;box-shadow:0 .4cqw 1.8cqw rgba(0,0,0,.35)}
+.x-pay-docs{position:relative;width:100%;height:100%}
+.x-pay-docs img{position:absolute;height:auto;box-shadow:0 10px 30px rgba(0,0,0,.35),0 2px 6px rgba(0,0,0,.2);border-radius:2px}
+.x-pd-st{width:40%;left:4%;top:4%;transform:rotate(-3deg)}
+.x-pd-wire{width:50%;right:3%;top:30%;transform:rotate(2.5deg)}
+.x-pay{padding:0!important;place-items:stretch!important}
+.x-tax{position:absolute;inset:0;z-index:2;display:grid;place-items:center;background:rgba(20,32,26,.25);opacity:0;transition:opacity .45s .1s;pointer-events:none}
+.x-tax.on{opacity:1}
+.x-tax img{width:74%;height:auto;transform:rotate(-1.5deg);box-shadow:0 12px 34px rgba(0,0,0,.35);border-radius:2px;margin-top:-6%}
+/* AC and water heater steps: a zoomed-in sample of the sticker we need */
+.x-zoom{position:absolute;right:7%;top:12%;width:46%;z-index:3;opacity:0;transform:translateY(8px) scale(.97);transition:opacity .45s .15s,transform .45s .15s;pointer-events:none}
+.x-zoom.on{opacity:1;transform:none}
+.x-zoom img{display:block;width:100%;height:auto;border-radius:8px;box-shadow:0 14px 34px rgba(0,0,0,.4);border:3px solid #fff}
+.x-zoom span{position:absolute;left:8px;top:-12px;z-index:1;background:var(--ember);color:#fff;font:700 11px/1 var(--sans);letter-spacing:.04em;padding:6px 10px;border-radius:99px}
+@media(max-width:900px){.x-zoom{width:52%;right:5%;top:16%}.x-zoom span{font-size:10px;padding:5px 8px}}
