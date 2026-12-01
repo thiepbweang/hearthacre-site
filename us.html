@@ -518,7 +518,7 @@ function flow(root){
  steps.forEach(function(s){var sv=s.querySelector(".x-fs-badge svg");if(sv&&!sv.querySelector(".ok")){var ns="http://www.w3.org/2000/svg",pth=document.createElementNS(ns,"path");pth.setAttribute("class","ok");pth.setAttribute("d","M31.5,46.5 l6,6 l11,-12");sv.appendChild(pth)}});
  var GAP=12;
  function layout(){if(root.offsetParent===null)return;steps.forEach(function(s,i){var d=segs[i];if(!d)return;var b=s.querySelector(".x-fs-badge").getBoundingClientRect(),n=steps[i+1].querySelector(".x-fs-badge").getBoundingClientRect(),sr=s.getBoundingClientRect();
-  var top=b.top+b.height*.83+GAP,bot=n.top+n.height*.05-GAP;d.style.top=(top-sr.top)+"px";d.style.height=Math.max(0,bot-top)+"px";d.style.left=(b.left+b.width/2-2-sr.left)+"px"})}
+  var top=b.top+b.height*.83+GAP,bot=n.top+n.height*.05-GAP;d.style.top=(top-sr.top)+"px";d.style.height=Math.max(0,bot-top)+"px";d.style.left=(b.left+b.width/2-2-sr.left)+"px";var n=Math.max(0,Math.floor((bot-top+7)/17));if(d._n!==n){d._n=n;d._k=-1;d.innerHTML=new Array(n+1).join("<b></b>")}})}
  function load(){if(loaded)return;loaded=true;for(var k in imgs){var im=imgs[k];if(im.dataset.src){im.src=im.dataset.src;im.removeAttribute("data-src")}}}
  function px(v){var d=document.createElement("div");d.style.cssText="position:absolute;visibility:hidden;height:"+v;root.appendChild(d);var h=d.offsetHeight;d.remove();return h}
  function compute(){
@@ -527,7 +527,7 @@ function flow(root){
   for(var i=0;i<steps.length;i++){if(steps[i].getBoundingClientRect().top<=T)si=i}
   var cards=[].slice.call(steps[si].querySelectorAll(".x-card"));
   for(var j=0;j<cards.length;j++){if(cards[j].getBoundingClientRect().top<=st+j*12+3)k=j}
-  /* the dashed line between steps fills by step (CSS), not every scroll frame, so it stays smooth on phones */
+  /* each dash turns orange on its own as the reading line passes it; dashes never move, so it stays smooth on phones */segs.forEach(function(d){if(!d||!d._n)return;var r=d.getBoundingClientRect(),k=Math.max(0,Math.min(d._n,Math.floor((Math.max(T,innerHeight*.62)-r.top+10)/17)));if(k===d._k)return;d._k=k;var c=d.children;for(var z=0;z<c.length;z++)c[z].classList.toggle("lit",z<k)});
   var key=si+":"+k;if(key===last)return;last=key;
   steps.forEach(function(s,x){s.classList.toggle("on",x===si);s.classList.toggle("done",x<si);
    [].forEach.call(s.querySelectorAll(".x-card"),function(c,y){c.classList.toggle("on",x===si&&y===k);c.classList.toggle("done",x<si||(x===si&&y<=k))})});
