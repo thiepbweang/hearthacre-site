@@ -45,3 +45,15 @@
 .hc-in input{border:1px solid rgba(30,59,48,.16);background:#F7F5F0;color:var(--ink,#1B2420);outline:none;transition:border-color .2s,box-shadow .2s,background .2s}
 .hc-in input:focus{border-color:#A94B2C;background:#fff;box-shadow:0 0 0 4px rgba(198,93,58,.16)}
 .hc-in button:focus-visible,.hc-quick button:focus-visible,.hc-acts a:focus-visible,.hc-x:focus-visible{outline:0;box-shadow:0 0 0 3px rgba(198,93,58,.4)}
+/* Sit bottom-left so nothing (including the Netlify toolbar shown to site owners) covers it */
+.hc-fab{right:auto;left:24px}
+.hc-panel{right:auto;left:24px}
+@media(max-width:700px){.hc-fab{left:14px;right:auto}.hc-panel{left:8px;right:8px}}
+/* Appears once the visitor scrolls past the opening screen, so it never sits on top of the hero */
+.hc-fab{opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .3s,transform .3s cubic-bezier(.2,.8,.2,1),visibility .3s,box-shadow .25s}
+.hc-fab.hc-show{opacity:1;visibility:visible;transform:none}
+.hc-fab.hc-show:hover{transform:translateY(-2px)}
+/* Compact round button so it never crowds page content; label shows only on very wide screens */
+.hc-fab{width:56px;padding:0;justify-content:center}
+.hc-fab span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(min-width:1600px){.hc-fab{width:auto;padding:0 22px 0 18px}.hc-fab span{position:static;width:auto;height:auto;overflow:visible;clip:auto}}

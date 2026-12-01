@@ -35,7 +35,7 @@ function isAddr(q){return /^\s*\d{1,6}\s+[a-z0-9 .'#-]{3,}/i.test(q)}
 function esc(s){return s.replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 
 var css=document.createElement("link");css.rel="stylesheet";css.href="css/chat.css";document.head.appendChild(css);
-var btn=document.createElement("button");btn.type="button";btn.className="hc-fab";btn.setAttribute("aria-expanded","false");btn.setAttribute("aria-controls","hc-panel");
+var btn=document.createElement("button");btn.type="button";btn.className="hc-fab";btn.setAttribute("aria-expanded","false");btn.setAttribute("aria-controls","hc-panel");btn.setAttribute("aria-label","Questions? Chat with Hearth Acre");btn.title="Questions? Get instant answers";
 btn.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.2 3.6c-.5.4-1.3.1-1.3-.6V16A2.5 2.5 0 0 1 4 13.5z"/></svg><span>Questions?</span>';
 var p=document.createElement("div");p.className="hc-panel";p.id="hc-panel";p.hidden=true;p.setAttribute("role","dialog");p.setAttribute("aria-label","Hearth Acre assistant");
 p.innerHTML='<div class="hc-head"><div class="hc-av" aria-hidden="true"><img src="logo.svg" alt=""></div><div><b>Hearth Acre</b><small>Instant answers, or reach Thiep directly</small></div><button type="button" class="hc-x" aria-label="Close"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15"/></svg></button></div><div class="hc-log" aria-live="polite"></div><div class="hc-quick"></div><form class="hc-in"><label class="hc-sr" for="hc-q">Type your question or property address</label><input id="hc-q" autocomplete="off" placeholder="Ask anything, or type your address" enterkeyhint="send"><button type="submit" aria-label="Send"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5.5 15 10l-4.5 4.5"/></svg></button></form><p class="hc-note">Automated answers from our FAQ. For anything specific, call or text '+PHONE+'.</p>';
@@ -62,5 +62,8 @@ p.querySelector(".hc-x").addEventListener("click",close);
 p.addEventListener("keydown",function(e){if(e.key==="Escape")close()});
 p.querySelector(".hc-in").addEventListener("submit",function(e){e.preventDefault();var v=inp.value.trim();if(!v)return;inp.value="";ask(v)});
 p.addEventListener("click",function(e){var a=e.target.closest(".hc-acts a");if(a&&window.HA&&HA.go&&a.getAttribute("href").indexOf(".html")>-1){e.preventDefault();HA.go(a.getAttribute("href"),btn)}});
+var hero=document.querySelector(".x-hero,.x-shero"),lim=function(){return hero?Math.max(240,hero.getBoundingClientRect().bottom+scrollY-innerHeight*.35):200};
+function vis(){btn.classList.toggle("hc-show",scrollY>lim()||!p.hidden||(!hero&&document.documentElement.scrollHeight<innerHeight+400))}
+addEventListener("scroll",vis,{passive:true});addEventListener("resize",vis);vis();
 window.HAChat={open:open,close:close};
 })();
