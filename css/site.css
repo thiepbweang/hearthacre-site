@@ -951,3 +951,19 @@ main a[href^="mailto:"]{overflow-wrap:anywhere}
  .x-mbar .x-btn{font-size:14px;padding-left:10px;padding-right:10px;white-space:nowrap}
 }
 .x-foot .x-ft-contact a{overflow-wrap:anywhere;white-space:normal}
+
+/* Bigger brand (2026-12-01, z): larger mark and wordmark in header and footer, plus a footer watermark */
+.x-nav .x-wrap{height:88px}
+.x-brand{gap:14px}
+.x-brand img{width:54px;height:54px}
+.x-brand .x-word{height:40px}
+.x-foot img.word{height:68px;margin-bottom:18px}
+.x-foot{position:relative;overflow:hidden}
+.x-foot>.x-wrap{position:relative;z-index:1}
+.x-foot:before{content:"";position:absolute;right:-90px;bottom:-110px;width:520px;height:520px;background:url(../img/watermark.svg) center/contain no-repeat;opacity:.05;pointer-events:none}
+@media(max-width:900px){.x-nav .x-wrap{height:76px}.x-brand{gap:11px}.x-brand img{width:46px;height:46px}.x-brand .x-word{height:32px}.x-foot img.word{height:56px}.x-foot:before{width:340px;height:340px;right:-80px;bottom:-60px}}
+@media(max-width:420px){.x-brand{gap:9px}.x-brand img{width:42px;height:42px}.x-brand .x-word{height:28px}}
+@media(max-width:360px){.x-brand{gap:7px}.x-brand img{width:34px;height:34px}.x-brand .x-word{height:20px}}
+.x-brand{flex-shrink:0;margin-right:10px}
+@media(min-width:1241px) and (max-width:1499px){.x-subpage .x-brand .x-word{height:34px}.x-subpage .x-brand img{width:48px;height:48px}.x-subpage .x-nav nav a{padding:8px 9px}}
+@media(min-width:1241px) and (max-width:1319px){.x-subpage .x-nav .x-back span{display:none}.x-subpage .x-nav .x-back{padding:6px}}
