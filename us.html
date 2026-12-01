@@ -548,7 +548,7 @@ function flow(root){
   for(var i=0;i<steps.length;i++){if(steps[i].getBoundingClientRect().top<=T)si=i}
   var cards=[].slice.call(steps[si].querySelectorAll(".x-card"));
   for(var j=0;j<cards.length;j++){if(cards[j].getBoundingClientRect().top<=st+j*12+3)k=j}
-  segs.forEach(function(d){if(!d)return;var r=d.getBoundingClientRect();d.firstChild.style.transform="scaleY("+(r.height?Math.max(0,Math.min(1,(T-r.top)/r.height)):0)+")"});
+  /* the dashed line between steps fills by step (CSS), not every scroll frame, so it stays smooth on phones */
   var key=si+":"+k;if(key===last)return;last=key;
   steps.forEach(function(s,x){s.classList.toggle("on",x===si);s.classList.toggle("done",x<si);
    [].forEach.call(s.querySelectorAll(".x-card"),function(c,y){c.classList.toggle("on",x===si&&y===k);c.classList.toggle("done",x<si||(x===si&&y<=k))})});

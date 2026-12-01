@@ -873,3 +873,9 @@ select{-webkit-appearance:none;appearance:none;padding-right:42px;background:#ff
 .x-flow-stagewrap{z-index:30}
 /* Use the stable viewport height so the orange progress line doesn't jump when the phone's address bar hides or shows */
 @supports(height:1svh){.x-flow{--gap:30svh}@media(max-width:900px){.x-flow{--gap:26svh}}}
+
+/* How it works: dashed connector between steps. It fills with a short animation when a step is done, instead of following every scroll frame (that looked jittery on phones). */
+.x-fs-seg{-webkit-mask:repeating-linear-gradient(to bottom,#000 0 8px,transparent 8px 15px);mask:repeating-linear-gradient(to bottom,#000 0 8px,transparent 8px 15px);border-radius:0}
+.x-fs-seg i{border-radius:0;transition:transform .8s cubic-bezier(.4,0,.2,1)}
+.x-fs.done .x-fs-seg i{transform:scaleY(1)}
+@media(prefers-reduced-motion:reduce){.x-fs-seg i{transition:none}}
