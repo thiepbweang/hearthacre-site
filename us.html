@@ -20,7 +20,7 @@
 </head>
 <body>
 <header class="x-nav" id="xnav"><div class="x-wrap">
- <a class="x-brand" href="#top"><img src="logo.svg" alt=""><div><b>Hearth Acre</b><small>Investments</small></div></a>
+ <a class="x-brand" href="#top"><img src="logo.svg" alt=""><span class="x-word" role="img" aria-label="Hearth Acre Investments"></span></a>
  <nav aria-label="Main"><a href="how-it-works.html">How it works</a><a href="where-we-buy.html">Where we buy</a><a href="reasons-to-sell.html">Reasons to sell</a><a href="why-direct.html">Why sell direct</a><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="investors.html">Investors</a></nav>
  <a class="x-btn pri" href="offer.html">Get my cash offer</a>
 </div></header>
@@ -474,7 +474,7 @@ if(start==="investor"||location.hash==="#jv-form"||location.hash==="#investors")
 </main>
 <footer class="x-foot"><div class="x-wrap">
  <div class="x-ft-top">
-  <div class="x-ft-brand"><div class="word">Hearth Acre</div><p>Direct cash offers on houses in <a href="texas-houses.html">Texas</a>, <a href="tennessee-houses.html">Tennessee</a> and <a href="montana-houses.html">Montana</a>, and on land in all three.</p></div>
+  <div class="x-ft-brand"><img class="word" src="img/wordmark-light.svg" alt="Hearth Acre Investments" width="720" height="171"><p>Direct cash offers on houses in <a href="texas-houses.html">Texas</a>, <a href="tennessee-houses.html">Tennessee</a> and <a href="montana-houses.html">Montana</a>, and on land in all three.</p></div>
   <div class="x-ft-contact"><a href="tel:+17139791939">(713) 979-1939</a><a href="mailto:hearthacreinvestments@gmail.com">hearthacreinvestments@gmail.com</a><span>Text or call, 9 AM to 9 PM Central</span></div>
  </div>
  <nav class="x-ft-nav" aria-label="Footer"><a href="how-it-works.html">How it works</a><a href="where-we-buy.html">Where we buy</a><a href="reasons-to-sell.html" class="x-ft-wide">Reasons to sell</a><a href="why-direct.html" class="x-ft-wide">Why sell direct</a><a href="about.html" class="x-ft-wide">About</a><a href="faq.html">FAQ</a><a href="investors.html">Investors</a><a href="book.html">Book a call</a></nav>
@@ -565,7 +565,7 @@ function flow(root){
  layout();if("ResizeObserver" in window)new ResizeObserver(function(){layout();on()}).observe(list);
  root.addEventListener("toggle",function(){layout();on()},true);
  if("IntersectionObserver" in window){new IntersectionObserver(function(es){if(es[0].isIntersecting)load()},{rootMargin:"1500px 0px"}).observe(root)}else load();
- window.addEventListener("scroll",on,{passive:true});window.addEventListener("resize",function(){last="";layout();on()});
+ window.addEventListener("scroll",on,{passive:true});var lw=innerWidth;window.addEventListener("resize",function(){if(innerWidth===lw)return;lw=innerWidth;last="";layout();on()});/* phones fire resize when the address bar hides; only a real width change needs a relayout */
  document.addEventListener("click",function(e){if(e.target.closest&&e.target.closest("[data-kind]")){setTimeout(function(){load();last="";layout();compute()},60)}});
  compute();
  

@@ -863,3 +863,13 @@ select{-webkit-appearance:none;appearance:none;padding-right:42px;background:#ff
 @media(max-width:1240px){.x-nav .x-wrap>.x-btn.pri{margin-left:auto}.x-nav .x-menu{margin-left:8px}}
 @media(max-width:900px){.x-nav .x-wrap>.x-back{margin-left:auto}.x-subpage .x-nav .x-wrap>.x-btn.pri{margin-left:0}}
 @media(max-width:900px){.x-nav .x-wrap>.x-btn.pri{display:none}.x-nav .x-menu{margin-left:auto}.x-nav .x-back~.x-menu{margin-left:8px}}
+
+/* New logo (2026-12): round house mark + curved caps wordmark */
+.x-brand img{border-radius:50%}
+.x-brand .x-word{display:block;height:30px;aspect-ratio:720/171;background:currentColor;-webkit-mask:url(../img/wordmark-light.svg) center/contain no-repeat;mask:url(../img/wordmark-light.svg) center/contain no-repeat}
+.x-foot img.word{display:block;width:auto;height:46px;margin-bottom:14px}
+@media(max-width:420px){.x-brand .x-word{height:25px}}
+/* How it works on phones: the photo always stays above the stacked step cards */
+.x-flow-stagewrap{z-index:30}
+/* Use the stable viewport height so the orange progress line doesn't jump when the phone's address bar hides or shows */
+@supports(height:1svh){.x-flow{--gap:30svh}@media(max-width:900px){.x-flow{--gap:26svh}}}
