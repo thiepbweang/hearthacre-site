@@ -31,7 +31,7 @@
  <h1>Sell your house or land <em>as is</em>, on your timeline.</h1>
  <p>Hearth Acre Investments makes direct cash offers on houses and land. No repairs, no open houses, no agent commissions. You get a clear written offer, and a local title company handles the closing.</p>
  <form class="x-quick" id="quick" novalidate><input id="q_addr" aria-label="Property address" placeholder="Property address" autocomplete="street-address" enterkeyhint="go"><button class="x-btn pri" type="submit">Get my cash offer</button></form>
- <p class="x-quick-alt">Takes about 2 minutes. No obligation. Or call <a href="tel:+17139791939">(713) 979-1939</a></p>
+ <p class="x-quick-alt">Takes about 2 minutes. No obligation. Or text a photo of the house to <a href="sms:+17139791939">(713) 979-1939</a></p>
  <div class="x-facts"><div><b>Any condition</b><span>We buy as is</span></div><div><b>$0</b><span>Commissions or fees to you</span></div><div><b>Your date</b><span>Close fast or wait for you</span></div><div><b>Title company</b><span>Holds the money and closes</span></div></div>
 </div></header>
 
@@ -59,260 +59,20 @@
 
 <section class="x-sec" id="walkthrough" style="background:var(--bone)"><div class="x-wrap">
  <div class="x-kick reveal">How it works</div>
- <h2 class="x-h2 reveal">From a few photos to closing day.</h2>
- <p class="x-lede reveal">Here is exactly what happens, step by step, using a typical brick ranch like the ones we buy. Tell us who you are and we will show you your path.</p>
- <div class="x-who reveal" id="start" role="tablist" aria-label="Which describes you">
-  <button type="button" role="tab" data-path="seller" aria-selected="true">I'm selling a property</button>
-  <button type="button" role="tab" data-path="investor" aria-selected="false">I'm an investor, builder or buyer</button>
- </div>
- <div class="x-path-pane" data-pane="investor" hidden>
-  <div class="x-inv">
-   <div class="x-panel"><h3>Buyers and builders</h3><p>Get our deals first. Tell us your areas, price range, beds, rehab level, duplex, triplex or quad, and how fast you close. We send only deals that match.</p><div class="x-cta"><a class="x-btn pri" href="#buyers">Join the buyer list</a><a class="x-btn line" href="book.html">Book a 15-minute call</a></div></div>
-   <div class="x-panel"><h3>Joint ventures with investors</h3><p>Have a deal under contract, or buyers for ours? We split the net assignment fee under one written agreement (HA-JV-1) signed before any address is shared.</p>
-    <div class="x-split"><div><small>You bring the deal</small><strong>50 / 50</strong><span>You hold the contract and the seller relationship. We bring the buyers, marketing and closing work.</span></div><div><small>We bring the deal</small><strong>50 / 50</strong><span>We hold the contract and the seller relationship. You bring the buyer who closes.</span></div></div>
-    <a class="x-btn pri" href="#jv-form">Send a deal or ask for the agreement</a></div>
-  </div>
-  <div class="x-panel" style="margin-top:18px"><h3>Deals that work for us</h3><p>Bring us a deal that fits these, and we can usually tell you yes or no within a day.</p>
-   <div class="x-req">
-    <div><small>Where</small><p>Texas houses: Harris, Fort Bend, Montgomery, Brazoria, Galveston, Dallas and Tarrant first; other Texas counties considered. Land: Liberty, San Jacinto, Montgomery and Southeast Texas. Montana: Billings and Yellowstone County houses, Flathead County land. Memphis through our partner.</p></div>
-    <div><small>What</small><p>Single-family, duplex, triplex or quad, any condition. Lots and acreage with road access.</p></div>
-    <div><small>Value</small><p>After-repair value about US$120,000 to US$400,000 for houses.</p></div>
-    <div><small>Equity</small><p>At least 30% equity: the mortgage, liens and back taxes together well under the value.</p></div>
-    <div><small>Paperwork</small><p>A signed purchase agreement that allows assignment, the seller disclosures, clear title so far, and a closing date with time left to market it.</p></div>
-    <div><small>Access and facts</small><p>Photos, one showing for our buyer, and honest numbers in writing: contract price, repairs, occupancy.</p></div>
-   </div>
-   <a class="x-btn pri" href="#jv-form" style="margin-top:8px">Send a deal</a></div>
-  <div class="x-panel" style="margin-top:18px"><h3>Our JV rules, in writing</h3>
-   <ol class="x-rules">
-    <li><b>Agreement first.</b> Both sides sign HA-JV-1 before the address, the seller's details or our buyer list are shared.</li>
-    <li><b>The split.</b> 50/50 of the net assignment fee (or net double-close spread), after title and closing costs. Any other split is written into the agreement before marketing starts.</li>
-    <li><b>Paid only at closing.</b> The title company pays both sides from the closing statement. No fees up front, no side payments.</li>
-    <li><b>The contract holder runs the seller.</b> One point of contact for the seller. The other side never contacts the seller.</li>
-    <li><b>No going around each other.</b> 12 months: neither side buys, assigns or sells that property or that buyer's deal without the other.</li>
-    <li><b>Only real contracts.</b> We market a deal only with a signed purchase agreement in hand, with the written disclosures the state requires (Texas and Tennessee both have them).</li>
-    <li><b>Buyer deposit.</b> The end buyer puts earnest money with the title company at assignment, usually US$3,000 to US$5,000, set in the assignment.</li>
-    <li><b>Closes through title.</b> Assignment or double close through a title company the contract names. Nothing closes outside title.</li>
-    <li><b>Data stays private.</b> Seller and buyer contact details are used for that deal only, never resold or added to another list.</li>
-    <li><b>Honest numbers.</b> Contract price, ARV, repairs and access are shared in writing, and any change is shared the same day.</li>
-   </ol>
-  </div>
-  <div class="x-panel" id="jv-form" style="margin-top:18px;scroll-margin-top:90px"><h3>Send a deal or ask for HA-JV-1</h3>
-   <form class="x-jvform" name="jv-deal" method="POST" action="thanks.html?jv=1" data-netlify="true" netlify-honeypot="bot-field">
-    <input type="hidden" name="form-name" value="jv-deal"><p class="hp"><label>Leave this empty <input name="bot-field"></label></p>
-    <div class="q"><label for="jv_role">I am</label><select id="jv_role" name="role" required><option value="">Choose</option><option>An investor with a deal under contract</option><option>An investor with buyers</option><option>A builder or investor buying</option><option>A lender or agent</option></select></div>
-    <div class="row2"><div class="q"><label for="jv_name">Name</label><input id="jv_name" name="name" autocomplete="name" required></div><div class="q"><label for="jv_co">Company <span class="opt">(optional)</span></label><input id="jv_co" name="company" autocomplete="organization"></div></div>
-    <div class="row2"><div class="q"><label for="jv_ph">Phone</label><input id="jv_ph" name="phone" type="tel" autocomplete="tel" required></div><div class="q"><label for="jv_em">Email</label><input id="jv_em" name="email" type="email" autocomplete="email" required></div></div>
-    <div class="row2"><div class="q"><label for="jv_area">City or zip of the deal</label><input id="jv_area" name="area" placeholder="No full address until HA-JV-1 is signed"></div><div class="q"><label for="jv_type">Property type</label><select id="jv_type" name="type"><option value="">Choose</option><option>House</option><option>Duplex</option><option>Triplex</option><option>Quad</option><option>Land</option></select></div></div>
-    <div class="row2"><div class="q"><label for="jv_cp">Contract price</label><input id="jv_cp" name="contract_price" inputmode="decimal"></div><div class="q"><label for="jv_arv">ARV and repairs</label><input id="jv_arv" name="arv_repairs" placeholder="ARV 250K, repairs 40K"></div></div>
-    <div class="row2"><div class="q"><label for="jv_close">Closing date</label><input id="jv_close" name="close_date" type="date"></div><div class="q"><label for="jv_asg">Assignable?</label><select id="jv_asg" name="assignable"><option value="">Choose</option><option>Yes, assignable</option><option>Double close only</option><option>Not sure</option></select></div></div>
-    <div class="q"><label for="jv_note">Anything else</label><textarea id="jv_note" name="notes" rows="3"></textarea></div>
-    <label class="consent"><input type="checkbox" name="consent_contact" value="yes" required><span>Thiep Weang (Hearth Acre Investments) may call, text or email me about this deal. Reply STOP anytime.</span></label>
-    <button class="x-btn pri" type="submit">Send</button>
-   </form>
-  </div>
- </div>
-
- <div class="x-path-pane" data-pane="seller">
- <div class="x-kind" role="tablist" aria-label="What are you selling">
-  <button type="button" role="tab" data-kind="house" aria-selected="true">A house</button>
-  <button type="button" role="tab" data-kind="land" aria-selected="false">Land or a lot</button>
- </div>
- <div data-kpane="land" hidden>
-<div class="x-flow" data-flow="land">
-  <div class="x-flow-stagewrap"><div class="x-flow-stage" aria-hidden="true"><img class="ph on" data-k="taxbill" src="https://images.unsplash.com/photo-1772588627342-5ec373e236d8?w=1200&h=750&fit=crop&auto=format&q=70" alt="" width="1200" height="750"><img class="ph" data-k="road" data-src="https://images.unsplash.com/photo-1784555073233-41c060029762?w=1200&h=750&fit=crop&auto=format&q=70" alt="" width="1200" height="750" fetchpriority="low"><img class="ph" data-k="aerial" data-src="https://images.unsplash.com/photo-1742825715166-f23f9ed20e24?w=1200&h=750&fit=crop&auto=format&q=70" alt="" width="1200" height="750" fetchpriority="low"><img class="ph" data-k="laptop" data-src="https://images.unsplash.com/photo-1575909812264-6902b55846ad?w=1200&h=750&fit=crop&auto=format&q=70&crop=focalpoint&fp-x=0.5&fp-y=0.56&fp-z=1.3" alt="" width="1200" height="750" fetchpriority="low"><img class="ph" data-k="desk" data-src="https://images.unsplash.com/photo-1632152133952-98b268dc4b86?w=1200&h=750&fit=crop&auto=format&q=70" alt="" width="1200" height="750" fetchpriority="low">
-   <div class="x-screen" data-ov="laptop" aria-hidden="true"><div class="x-scr-bar"><i></i><i></i><i></i><span>Written cash offer (sample).pdf</span></div>
-    <div class="x-scr-body"><div class="x-scr-doc"><img class="x-scr-pdf" src="img/docs/offer-land.svg" alt="" loading="lazy" width="816" height="1056"></div>
-    <div class="x-scr-side"><small>In plain words</small><ul><li>As is. No repairs, no cleaning</li><li>No fees or commission to you</li><li>Title company holds the money</li><li>Questions? Call or text Thiep</li></ul></div></div>
-   </div><div class="x-pay" data-ov="pay" aria-hidden="true"><div class="x-pay-docs"><img class="x-pd-st" src="img/docs/settlement-land.svg" alt="" loading="lazy" width="816" height="1056"><img class="x-pd-wire" src="img/docs/wire-land.svg" alt="" loading="lazy" width="816" height="440"></div></div>
-   <div class="x-tax" data-ov="tax" aria-hidden="true"><img src="img/docs/taxbill.svg" alt="" loading="lazy" width="816" height="470"></div>
-   <div class="x-vf"><i class="c tl"></i><i class="c tr"></i><i class="c bl"></i><i class="c br"></i><span class="x-vf-chip"></span></div>
-   <div class="x-walk-cap"><b class="x-fn">1</b><span class="x-ft">Tell us which parcel</span></div>
-  </div></div>
-  <ol class="x-fs-list"><div class="x-fs-rail" aria-hidden="true"><i></i></div>
-  <li class="x-fs" data-cap="Tell us which parcel">
-   <div class="x-fs-badge" aria-hidden="true"><svg viewBox="0 0 80 80"><defs><path id="arcl1" d="M9,44 A31,31 0 0 1 71,44"/></defs><text class="arc"><textPath href="#arcl1" startOffset="50%" text-anchor="middle">STEP 1</textPath></text><circle cx="40" cy="46" r="20"/><text class="num" x="40" y="53" text-anchor="middle">1</text></svg></div>
-   <div class="x-fs-head"><small class="x-day">Day 1</small><h3>Tell us which parcel</h3><p>The address if it has one, or the parcel number from your tax bill. That is enough for us to pull the county map.</p></div>
-   <div class="x-fs-stack"><div class="x-card" style="--i:0" data-img="taxbill" data-ov="tax" data-cap="The parcel number is on your tax bill."><i class="x-chk" aria-hidden="true"></i><b>Parcel number or address</b><span>Plus the acreage, if you know it.</span><div class="x-card-how"><details class="x-how"><summary>How to find your parcel number</summary><div><p>It is on your county property tax bill or appraisal notice, usually called the account number, parcel ID or APN. In Harris County it is the 13-digit HCAD account number. You can also search your name or address on the county appraisal district website.</p></div></details></div></div></div>
-   
-  </li><li class="x-fs" data-shots="1" data-cap="One photo, if you can">
-   <div class="x-fs-badge" aria-hidden="true"><svg viewBox="0 0 80 80"><defs><path id="arcl2" d="M9,44 A31,31 0 0 1 71,44"/></defs><text class="arc"><textPath href="#arcl2" startOffset="50%" text-anchor="middle">STEP 2</textPath></text><circle cx="40" cy="46" r="20"/><text class="num" x="40" y="53" text-anchor="middle">2</text></svg></div>
-   <div class="x-fs-head"><small class="x-day">Day 1</small><h3>One photo from the road, if you can</h3><p>Optional. Satellite and county maps get us most of the way.</p></div>
-   <div class="x-fs-stack"><div class="x-card" style="--i:0" data-img="road" data-cap="Stand on the road, the whole front of the lot."><i class="x-chk" aria-hidden="true"></i><b>Road frontage</b><span>Stand on the road and get the whole front of the lot.</span></div></div>
-   
-  </li><li class="x-fs" data-cap="We check it like a builder">
-   <div class="x-fs-badge" aria-hidden="true"><svg viewBox="0 0 80 80"><defs><path id="arcl3" d="M9,44 A31,31 0 0 1 71,44"/></defs><text class="arc"><textPath href="#arcl3" startOffset="50%" text-anchor="middle">STEP 3</textPath></text><circle cx="40" cy="46" r="20"/><text class="num" x="40" y="53" text-anchor="middle">3</text></svg></div>
-   <div class="x-fs-head"><small class="x-day">Days 1 to 3</small><h3>We check what a builder checks</h3><p>Road access, water and electric nearby, septic or sewer, flood zone, wetlands, deed restrictions and back taxes. You do not need to know any of it.</p></div>
-   <div class="x-fs-stack"><div class="x-card" style="--i:0" data-img="aerial" data-cap="We look it up: access, utilities, flood zone."><i class="x-chk" aria-hidden="true"></i><b>We do the research</b><span>County maps, FEMA flood map, utilities and back taxes.</span></div></div>
-   
-  </li><li class="x-fs" data-cap="Your offer arrives by email">
-   <div class="x-fs-badge" aria-hidden="true"><svg viewBox="0 0 80 80"><defs><path id="arcl4" d="M9,44 A31,31 0 0 1 71,44"/></defs><text class="arc"><textPath href="#arcl4" startOffset="50%" text-anchor="middle">STEP 4</textPath></text><circle cx="40" cy="46" r="20"/><text class="num" x="40" y="53" text-anchor="middle">4</text></svg></div>
-   <div class="x-fs-head"><small class="x-day">Days 2 to 4</small><h3>Your written offer arrives by email</h3><p>A clear cash number and a vacant land purchase agreement you can read at your own pace and sign online. Say no and that is the end of it.</p></div>
-   <div class="x-fs-stack"><div class="x-card" style="--i:0" data-img="laptop" data-ov="laptop" data-cap="Your offer and agreement, by email."><i class="x-chk" aria-hidden="true"></i><b>Read your offer</b><span>A cash number and the agreement, to read at your own pace.</span></div></div>
-   
-  </li><li class="x-fs" data-cap="The title company pays you">
-   <div class="x-fs-badge" aria-hidden="true"><svg viewBox="0 0 80 80"><defs><path id="arcl5" d="M9,44 A31,31 0 0 1 71,44"/></defs><text class="arc"><textPath href="#arcl5" startOffset="50%" text-anchor="middle">STEP 5</textPath></text><circle cx="40" cy="46" r="20"/><text class="num" x="40" y="53" text-anchor="middle">5</text></svg></div>
-   <div class="x-fs-head"><small class="x-day">Closing day</small><h3>The title company closes it and pays you</h3><p>Back taxes, old liens, heirs who need to sign: the title company handles it, pays them from the sale money and wires you the rest. You never pay us a fee.</p></div>
-   <div class="x-fs-stack"><div class="x-card" style="--i:0" data-img="desk" data-ov="pay" data-cap="Example closing statement and wire."><i class="x-chk" aria-hidden="true"></i><b>You get paid</b><span>By wire or check, on the date you pick.</span></div></div>
-   <div class="x-fs-more"><a class="x-btn pri x-open-intake" href="offer.html">Get my written offer for land</a><p class="x-booklink">Want to talk it through first? <a href="book.html">Click here to book a call or video meeting</a> and we will walk you through every step for your property.</p></div>
-  </li>
-  </ol>
- </div>
-<div class="x-tl" data-tl="land"><div class="x-tl-bar" role="tablist" aria-label="Timeline"><button type="button" role="tab" class="x-tl-i on" data-tli="0" data-step="0" aria-selected="true"><small>Day 1</small><b>Tell us which parcel</b></button><button type="button" role="tab" class="x-tl-i" data-tli="1" data-step="2" aria-selected="false"><small>Days 1 to 3</small><b>We check it like a builder</b></button><button type="button" role="tab" class="x-tl-i" data-tli="2" data-step="3" aria-selected="false"><small>Days 2 to 4</small><b>Written offer by email</b></button><button type="button" role="tab" class="x-tl-i" data-tli="3" data-step="3" aria-selected="false"><small>When you are ready</small><b>You sign online</b></button><button type="button" role="tab" class="x-tl-i" data-tli="4" data-step="4" aria-selected="false"><small>Weeks 1 to 6</small><b>Title and survey</b></button><button type="button" role="tab" class="x-tl-i" data-tli="5" data-step="4" aria-selected="false"><small>Closing day</small><b>Get paid</b></button></div><div class="x-tl-panels"><div class="x-tl-p" data-tlp="0"><div class="x-tl-ph"><small>Day 1</small><b>Tell us which parcel</b></div><div class="x-tl-g"><div><span>What happens</span><p>The address or parcel number, acreage if you know it, and any photos.</p></div><div><span>What you need</span><p>The parcel number from your tax bill.</p></div><div><span>Helpful tip</span><p>No photos? Fine for land. Maps do most of the work.</p></div></div></div><div class="x-tl-p" data-tlp="1" hidden><div class="x-tl-ph"><small>Days 1 to 3</small><b>We check it like a builder</b></div><div class="x-tl-g"><div><span>What happens</span><p>Road access, utilities nearby, flood zone, wetlands, restrictions and back taxes.</p></div><div><span>What you need</span><p>Nothing.</p></div><div><span>Helpful tip</span><p>Tell us anything you know: old surveys, easements, a well or septic.</p></div></div></div><div class="x-tl-p" data-tlp="2" hidden><div class="x-tl-ph"><small>Days 2 to 4</small><b>Written offer by email</b></div><div class="x-tl-g"><div><span>What happens</span><p>A clear cash number and a vacant land purchase agreement.</p></div><div><span>What you need</span><p>Nothing until you decide.</p></div><div><span>Helpful tip</span><p>Questions are free. Saying no ends it.</p></div></div></div><div class="x-tl-p" data-tlp="3" hidden><div class="x-tl-ph"><small>When you are ready</small><b>You sign online</b></div><div class="x-tl-g"><div><span>What happens</span><p>Everyone on the title signs; heirs too if it was inherited.</p></div><div><span>What you need</span><p>IDs for each signer later.</p></div><div><span>Helpful tip</span><p>Several heirs? Common with land. The title company guides it.</p></div></div></div><div class="x-tl-p" data-tlp="4" hidden><div class="x-tl-ph"><small>Weeks 1 to 6</small><b>Title and survey</b></div><div class="x-tl-g"><div><span>What happens</span><p>The title company clears back taxes and liens and may order a survey.</p></div><div><span>What you need</span><p>Answer title emails.</p></div><div><span>Helpful tip</span><p>Liens and back taxes come out of the sale money.</p></div></div></div><div class="x-tl-p" data-tlp="5" hidden><div class="x-tl-ph"><small>Closing day</small><b>Get paid</b></div><div class="x-tl-g"><div><span>What happens</span><p>Sign the deed with the title company or a mobile notary; paid by check or wire.</p></div><div><span>What you need</span><p>Photo ID.</p></div><div><span>Helpful tip</span><p>You pick the date.</p></div></div></div></div></div>
- </div>
- <div data-kpane="house">
-<div class="x-flow" data-flow="house">
-  <div class="x-flow-stagewrap"><div class="x-flow-stage" aria-hidden="true"><img class="ph on" data-k="house" src="https://images.unsplash.com/photo-1783628092605-6fc6fb2a3b8c?w=1200&h=750&fit=crop&auto=format&q=70" alt="" width="1200" height="750"><img class="ph" data-k="front" data-src="https://images.unsplash.com/photo-1787094535228-b4861050479a?w=1200&h=750&fit=crop&auto=format&q=70" alt="" width="1200" height="750" fetchpriority="low"><img class="ph" data-k="back" data-src="https://images.unsplash.com/photo-1792630862814-9f692f7f54aa?w=1200&h=750&fit=crop&auto=format&q=70" alt="" width="1200" height="750" fetchpriority="low"><img class="ph" data-k="ac" data-src="https://images.unsplash.com/photo-1651474738521-efacfb201039?w=1200&h=750&fit=crop&auto=format&q=70&crop=focalpoint&fp-x=0.7&fp-y=0.72" alt="" width="1200" height="750" fetchpriority="low"><img class="ph" data-k="wh" data-src="https://images.unsplash.com/photo-1620653713380-7a34b773fef8?w=1200&h=750&fit=crop&auto=format&q=70" alt="" width="1200" height="750" fetchpriority="low"><img class="ph" data-k="kitchen" data-src="https://images.unsplash.com/photo-1699615823047-700ca5e2bab4?w=1200&h=750&fit=crop&auto=format&q=70" alt="" width="1200" height="750" fetchpriority="low"><img class="ph" data-k="bath" data-src="https://images.unsplash.com/photo-1560185127-bdf08e449371?w=1200&h=750&fit=crop&auto=format&q=70" alt="" width="1200" height="750" fetchpriority="low"><img class="ph" data-k="worst" data-src="https://images.unsplash.com/photo-1737739973200-61c2ae4d1272?w=1200&h=750&fit=crop&auto=format&q=70" alt="" width="1200" height="750" fetchpriority="low"><img class="ph" data-k="laptop" data-src="https://images.unsplash.com/photo-1575909812264-6902b55846ad?w=1200&h=750&fit=crop&auto=format&q=70&crop=focalpoint&fp-x=0.5&fp-y=0.56&fp-z=1.3" alt="" width="1200" height="750" fetchpriority="low"><img class="ph" data-k="showing" data-src="https://images.unsplash.com/photo-1793586938427-e8e37441c962?w=1200&h=750&fit=crop&auto=format&q=70" alt="" width="1200" height="750" fetchpriority="low"><img class="ph" data-k="desk" data-src="https://images.unsplash.com/photo-1632152133952-98b268dc4b86?w=1200&h=750&fit=crop&auto=format&q=70" alt="" width="1200" height="750" fetchpriority="low">
-   <div class="x-screen" data-ov="laptop" aria-hidden="true"><div class="x-scr-bar"><i></i><i></i><i></i><span>Written cash offer (sample).pdf</span></div>
-    <div class="x-scr-body"><div class="x-scr-doc"><img class="x-scr-pdf" src="img/docs/offer-house.svg" alt="" loading="lazy" width="816" height="1056"></div>
-    <div class="x-scr-side"><small>In plain words</small><ul><li>As is. No repairs, no cleaning</li><li>No fees or commission to you</li><li>Title company holds the money</li><li>Questions? Call or text Thiep</li></ul></div></div>
-   </div><div class="x-pay" data-ov="pay" aria-hidden="true"><div class="x-pay-docs"><img class="x-pd-st" src="img/docs/settlement-house.svg" alt="" loading="lazy" width="816" height="1056"><img class="x-pd-wire" src="img/docs/wire-house.svg" alt="" loading="lazy" width="816" height="440"></div></div>
-   <div class="x-zoom" data-ov="acplate" aria-hidden="true"><span>Zoom in on the sticker</span><img src="img/docs/plate-ac.svg" alt="" loading="lazy" width="640" height="400"></div>
-   <div class="x-zoom" data-ov="whplate" aria-hidden="true"><span>Zoom in on the sticker</span><img src="img/docs/plate-wh.svg" alt="" loading="lazy" width="640" height="400"></div>
-   <div class="x-vf"><i class="c tl"></i><i class="c tr"></i><i class="c bl"></i><i class="c br"></i><span class="x-vf-chip"></span></div>
-   <div class="x-walk-cap"><b class="x-fn">1</b><span class="x-ft">Tell us about the house</span></div>
-  </div></div>
-  <ol class="x-fs-list"><div class="x-fs-rail" aria-hidden="true"><i></i></div>
-  <li class="x-fs" data-cap="Tell us about the house">
-   <div class="x-fs-badge" aria-hidden="true"><svg viewBox="0 0 80 80"><defs><path id="arch1" d="M9,44 A31,31 0 0 1 71,44"/></defs><text class="arc"><textPath href="#arch1" startOffset="50%" text-anchor="middle">STEP 1</textPath></text><circle cx="40" cy="46" r="20"/><text class="num" x="40" y="53" text-anchor="middle">1</text></svg></div>
-   <div class="x-fs-head"><small class="x-day">Day 1</small><h3>Tell us about the house</h3><p>A few quick questions by form, text or call. No wrong answers, and answering does not commit you to anything.</p></div>
-   <div class="x-fs-stack"><div class="x-card" style="--i:0" data-img="house" data-cap="A few questions about the house"><i class="x-chk" aria-hidden="true"></i><b>Answer a few questions</b><span>Form, text or call, whichever is easiest.</span><ul class="x-qlist"><li>Why you are selling, and by when</li><li>Who is on the title</li><li>Roughly what is owed</li><li>Empty, rented or lived in</li><li>What needs fixing</li></ul></div></div>
-   <div class="x-fs-more"><a class="x-btn pri x-open-intake" href="offer.html">Start the questions</a></div>
-  </li><li class="x-fs" data-shots="1" data-cap="Photos of the outside">
-   <div class="x-fs-badge" aria-hidden="true"><svg viewBox="0 0 80 80"><defs><path id="arch2" d="M9,44 A31,31 0 0 1 71,44"/></defs><text class="arc"><textPath href="#arch2" startOffset="50%" text-anchor="middle">STEP 2</textPath></text><circle cx="40" cy="46" r="20"/><text class="num" x="40" y="53" text-anchor="middle">2</text></svg></div>
-   <div class="x-fs-head"><small class="x-day">Day 1</small><h3>Two photos of the outside</h3><p>Phone photos are fine.</p></div>
-   <div class="x-fs-stack"><div class="x-card" style="--i:0" data-img="front" data-cap="From across the street, the whole house in one shot."><i class="x-chk" aria-hidden="true"></i><b>Front of the house</b><span>From across the street, the whole house in one shot.</span></div><div class="x-card" style="--i:1" data-img="back" data-cap="The back wall with the roof in view."><i class="x-chk" aria-hidden="true"></i><b>Back of the house and the roof</b><span>Step back until the back wall and the roof fit.</span></div></div>
-   <div class="x-fs-more"><details class="x-how"><summary>How to tell us about the roof</summary><div>
-<p>Stand in the yard and photo each side of the roof. Zoom in on the worst spot: curled or missing shingles, patches, sagging.</p>
-<p>Know when it was replaced? A receipt, a permit or a rough year is perfect. Inside, photo any brown stains on ceilings. That tells us about leaks.</p></div></details></div>
-  </li><li class="x-fs" data-shots="1" data-cap="The 2 big-ticket items">
-   <div class="x-fs-badge" aria-hidden="true"><svg viewBox="0 0 80 80"><defs><path id="arch3" d="M9,44 A31,31 0 0 1 71,44"/></defs><text class="arc"><textPath href="#arch3" startOffset="50%" text-anchor="middle">STEP 3</textPath></text><circle cx="40" cy="46" r="20"/><text class="num" x="40" y="53" text-anchor="middle">3</text></svg></div>
-   <div class="x-fs-head"><small class="x-day">Day 1</small><h3>The 2 big-ticket items: AC and water heater</h3><p>Their age moves the price more than anything else. You do not need to know the years; the label tells us.</p></div>
-   <div class="x-fs-stack"><div class="x-card" style="--i:0" data-img="ac" data-ov="acplate" data-cap="The sticker on the side of the outside AC unit."><i class="x-chk" aria-hidden="true"></i><b>AC unit sticker</b><span>The metal box with a fan beside the house. One close photo of the sticker on its side.</span></div><div class="x-card" style="--i:1" data-img="wh" data-ov="whplate" data-cap="The label on the water heater tank."><i class="x-chk" aria-hidden="true"></i><b>Water heater label</b><span>Garage, closet or attic. One close photo of the label on the tank.</span></div></div>
-   <div class="x-fs-more"><details class="x-how"><summary>How to find your AC and heat type</summary><div>
-<p><b>Outside unit:</b> the metal box with a fan on top beside the house. There is a sticker (data plate) on its side with the brand, model and serial. Take one clear, close photo of that sticker. The serial usually tells us the year it was made, so you do not need to know it.</p>
-<p><b>Inside unit:</b> look in a hallway closet, the garage or the attic. If it has a gas pipe and a flue going up, it is a gas furnace. Photo its sticker too.</p>
-<p><b>Heat pump or not:</b> if the outside sticker says "heat pump", or your thermostat has an "Em Heat" or "Aux" setting, it is a heat pump. Window units or wall units only? Just tell us.</p></div></details><details class="x-how"><summary>How to find your water heater</summary><div>
-<p>Usually in the garage, a utility closet or the attic. A tall round tank, or a small box on the wall if it is tankless.</p>
-<p><b>Gas or electric:</b> a gas one has a pipe with a valve going in near the bottom and a metal flue pipe on top. An electric one has a power cable and no flue.</p>
-<p>Photo the label on the tank. It shows the size in gallons and a serial number that usually tells us the year.</p></div></details><details class="x-how"><summary>Sewer or septic: what happens when you flush</summary><div>
-<p><b>City sewer:</b> your water bill has a sewer or wastewater charge on it. Most homes in town are on sewer.</p>
-<p><b>Septic tank:</b> no sewer charge on the bill, and somewhere in the yard (often 10 to 20 feet from the house) there are one or two round lids or a concrete cover. Common in the country and on bigger lots.</p>
-<p>Not sure? Look at an old water bill, or the closing papers from when you bought it. You can also call the county or city utility office and ask. Same for water: city water or a well.</p></div></details></div>
-  </li><li class="x-fs" data-shots="1" data-cap="Three photos inside">
-   <div class="x-fs-badge" aria-hidden="true"><svg viewBox="0 0 80 80"><defs><path id="arch4" d="M9,44 A31,31 0 0 1 71,44"/></defs><text class="arc"><textPath href="#arch4" startOffset="50%" text-anchor="middle">STEP 4</textPath></text><circle cx="40" cy="46" r="20"/><text class="num" x="40" y="53" text-anchor="middle">4</text></svg></div>
-   <div class="x-fs-head"><small class="x-day">Day 1</small><h3>Three photos inside, just as it is</h3><p>No cleaning, no fixing. We buy as is.</p></div>
-   <div class="x-fs-stack"><div class="x-card" style="--i:0" data-img="kitchen" data-cap="Kitchen from the doorway."><i class="x-chk" aria-hidden="true"></i><b>Kitchen</b><span>From the doorway: counters, cabinets, stove and sink.</span></div><div class="x-card" style="--i:1" data-img="bath" data-cap="Main bathroom from the door."><i class="x-chk" aria-hidden="true"></i><b>Main bathroom</b><span>From the door: tub or shower, toilet and sink together.</span></div><div class="x-card" style="--i:2" data-img="worst" data-cap="The worst problem, up close."><i class="x-chk" aria-hidden="true"></i><b>The worst problem</b><span>A leak, a ceiling stain, a crack or foundation trouble. Close up.</span></div></div>
-   <div class="x-fs-more"><a class="x-btn pri x-open-intake" href="offer.html">Upload my photos</a></div>
-  </li><li class="x-fs" data-cap="Your offer arrives by email">
-   <div class="x-fs-badge" aria-hidden="true"><svg viewBox="0 0 80 80"><defs><path id="arch5" d="M9,44 A31,31 0 0 1 71,44"/></defs><text class="arc"><textPath href="#arch5" startOffset="50%" text-anchor="middle">STEP 5</textPath></text><circle cx="40" cy="46" r="20"/><text class="num" x="40" y="53" text-anchor="middle">5</text></svg></div>
-   <div class="x-fs-head"><small class="x-day">Day 2</small><h3>Your written offer arrives by email</h3><p>We check your photos and answers against recent sales nearby, then email a clear number and our purchase agreement. You sign online only if it works for you. If not, say no and that is the end of it.</p></div>
-   <div class="x-fs-stack"><div class="x-card" style="--i:0" data-img="laptop" data-ov="laptop" data-cap="Your offer and agreement, by email."><i class="x-chk" aria-hidden="true"></i><b>Read your offer</b><span>A cash number and the agreement, to read at your own pace.</span></div></div>
-   <div class="x-fs-more"><details class="x-how"><summary>What you sign: a short summary</summary><div><div class="x-doc"><div class="x-doc-h"><small>What you sign</small><b>House Purchase and Sale Agreement (As Is)</b></div>
-     <ul>
-      <li><b>Cash price</b>, paid to you at closing through a title company. Not based on a loan.</li>
-      <li><b>Earnest money</b> goes to the title company within 3 days and counts toward the price.</li>
-      <li><b>As is.</b> No repairs, no cleaning. Leave what you do not want.</li>
-      <li><b>30-day inspection period.</b> We can still cancel in that window. After it, if we do not close, you keep the earnest money.</li>
-      <li><b>Liens and back taxes</b> are paid off by the title company from the sale money.</li>
-      <li><b>We may assign the contract</b> to another buyer. Your price and terms do not change, and any fee is paid by that buyer and shown on the closing statement.</li>
-      <li><b>You get a plain-English disclosure</b> about assignment before you sign anything.</li>
-      <li><b>Closing</b> at the title company, usually about 45 days out, or the date you need. Our share of closing costs is capped in writing.</li>
-      <li><b>E-signature</b> counts. The deed itself is signed with the title company.</li>
-     </ul>
-     <p class="x-fine" style="margin:8px 0 0">A short summary of our Texas agreement. The exact numbers and dates are filled in for your house, and the signed agreement is what counts.</p></div></div></details></div>
-  </li><li class="x-fs" data-cap="One showing">
-   <div class="x-fs-badge" aria-hidden="true"><svg viewBox="0 0 80 80"><defs><path id="arch6" d="M9,44 A31,31 0 0 1 71,44"/></defs><text class="arc"><textPath href="#arch6" startOffset="50%" text-anchor="middle">STEP 6</textPath></text><circle cx="40" cy="46" r="20"/><text class="num" x="40" y="53" text-anchor="middle">6</text></svg></div>
-   <div class="x-fs-head"><small class="x-day">Week 1 to 2</small><h3>One showing, at a time you pick</h3><p>After you sign, a buyer or an inspector visits once. No open houses and no stream of strangers.</p></div>
-   <div class="x-fs-stack"><div class="x-card" style="--i:0" data-img="showing" data-cap="One visit, at a time you pick."><i class="x-chk" aria-hidden="true"></i><b>One visit</b><span>You choose the day and time. Utilities on, and a way in.</span></div></div>
-   
-  </li><li class="x-fs" data-cap="The title company pays you">
-   <div class="x-fs-badge" aria-hidden="true"><svg viewBox="0 0 80 80"><defs><path id="arch7" d="M9,44 A31,31 0 0 1 71,44"/></defs><text class="arc"><textPath href="#arch7" startOffset="50%" text-anchor="middle">STEP 7</textPath></text><circle cx="40" cy="46" r="20"/><text class="num" x="40" y="53" text-anchor="middle">7</text></svg></div>
-   <div class="x-fs-head"><small class="x-day">Closing day</small><h3>The title company closes it and pays you</h3><p>A local title company checks the title, pays off any mortgage or back taxes from the sale, and wires you the rest. You never pay us a fee.</p></div>
-   <div class="x-fs-stack"><div class="x-card" style="--i:0" data-img="desk" data-ov="pay" data-cap="Example closing statement and wire."><i class="x-chk" aria-hidden="true"></i><b>You get paid</b><span>By wire or check from the title company, on the date you pick.</span></div></div>
-   <div class="x-fs-more"><a class="x-btn pri x-open-intake" href="offer.html">Get my written offer</a><div class="x-outro"><small>That is the whole process</small><b>Your price in writing. Your closing date. No fees to you.</b><p>Seven photos, a few questions and one signature. The title company does the rest.</p></div><p class="x-booklink">Want to talk it through first? <a href="book.html">Click here to book a call or video meeting</a> and we will walk you through every step for your property.</p></div>
-  </li>
-  </ol>
- </div>
- </div>
-
- <div data-kpane="house" class="x-know reveal"><h3>Good to know before you start</h3><p>The questions most sellers ask us, answered plainly.</p><div class="x-know-g">
- <div><b>How we set the price</b><p>We compare your house with recent sales nearby, take off what the repairs in your photos will cost, and leave room for the buyer who does them. You see the number in writing before you decide anything.</p></div>
- <div><b>What it costs you</b><p>No commission and no fee to us. Who pays which closing costs is written into the offer before you sign. Your mortgage, back taxes or liens are paid out of the sale money, not out of your pocket.</p></div>
- <div><b>Behind on payments or taxes</b><p>That is common and fine. The title company gets the exact payoff amounts and clears them at closing. If a tax sale or foreclosure date is close, tell us the date first so we can work to it.</p></div>
- <div><b>Tenants, or you still live there</b><p>We buy houses that are empty, rented or lived in. Tell us about any lease. Need time to move? Ask before you sign, and if it works the move-out date goes into the agreement in writing.</p></div>
- <div><b>Inherited, or more than one owner</b><p>Everyone on the title signs, including heirs. If the estate is not settled yet, the title company tells us what papers are needed, and we can wait for them.</p></div>
- <div><b>Changing your mind</b><p>Before you sign, say no at any time and that is the end of it. Once you sign, the agreement binds both sides, so read it first and ask us anything. Our 30-day inspection period is written in it.</p></div>
- <div><b>What you leave behind</b><p>Take what you want and leave the rest. No cleaning out, no hauling.</p></div>
- <div><b>Your information</b><p>Used only to talk with you about your property. Never sold. See the <a href="privacy.html">privacy page</a>.</p></div>
-</div></div>
-<div data-kpane="house"><div class="x-tl" data-tl="house"><div class="x-tl-bar" role="tablist" aria-label="Timeline"><button type="button" role="tab" class="x-tl-i on" data-tli="0" data-step="0" aria-selected="true"><small>Day 1</small><b>Photos and a few questions</b></button><button type="button" role="tab" class="x-tl-i" data-tli="1" data-step="4" aria-selected="false"><small>Days 1 to 2</small><b>Written offer by email</b></button><button type="button" role="tab" class="x-tl-i" data-tli="2" data-step="4" aria-selected="false"><small>Day 3 or when you are ready</small><b>You sign online</b></button><button type="button" role="tab" class="x-tl-i" data-tli="3" data-step="5" aria-selected="false"><small>Week 1 to 2</small><b>One showing</b></button><button type="button" role="tab" class="x-tl-i" data-tli="4" data-step="6" aria-selected="false"><small>Weeks 1 to 6</small><b>Title company checks everything</b></button><button type="button" role="tab" class="x-tl-i" data-tli="5" data-step="6" aria-selected="false"><small>Closing day</small><b>Sign and get paid</b></button></div><div class="x-tl-panels"><div class="x-tl-p" data-tlp="0"><div class="x-tl-ph"><small>Day 1</small><b>Photos and a few questions</b></div><div class="x-tl-g"><div><span>What happens</span><p>You send photos of the outside, each room, and the AC, water heater and panel labels, then answer a few questions about the house and your timeline.</p></div><div><span>What you need</span><p>Your phone, the address, who is on the title.</p></div><div><span>Helpful tip</span><p>Do it in daylight with the lights on. Blurry is fine; missing rooms are not.</p></div></div></div><div class="x-tl-p" data-tlp="1" hidden><div class="x-tl-ph"><small>Days 1 to 2</small><b>Written offer by email</b></div><div class="x-tl-g"><div><span>What happens</span><p>We compare your photos and answers with recent sales nearby and email a clear cash number plus the purchase agreement.</p></div><div><span>What you need</span><p>Nothing. Read it when you are ready.</p></div><div><span>Helpful tip</span><p>Call or text with any question. Asking does not commit you to anything.</p></div></div></div><div class="x-tl-p" data-tlp="2" hidden><div class="x-tl-ph"><small>Day 3 or when you are ready</small><b>You sign online</b></div><div class="x-tl-g"><div><span>What happens</span><p>If the offer works for you, you sign online. You get a copy right away and a plain-English disclosure first.</p></div><div><span>What you need</span><p>Everyone on the title signs (spouse too, if it is a homestead).</p></div><div><span>Helpful tip</span><p>Not sure everyone can sign? Tell us early; the title company can often help.</p></div></div></div><div class="x-tl-p" data-tlp="3" hidden><div class="x-tl-ph"><small>Week 1 to 2</small><b>One showing</b></div><div class="x-tl-g"><div><span>What happens</span><p>A buyer or an inspector visits once, at a time you pick. No open houses.</p></div><div><span>What you need</span><p>Utilities on, and a way in (you, a neighbour or a lockbox).</p></div><div><span>Helpful tip</span><p>Leave the house as it is. No cleaning needed.</p></div></div></div><div class="x-tl-p" data-tlp="4" hidden><div class="x-tl-ph"><small>Weeks 1 to 6</small><b>Title company checks everything</b></div><div class="x-tl-g"><div><span>What happens</span><p>The title company checks ownership, orders payoffs for any mortgage, liens or back taxes, and prepares the closing papers.</p></div><div><span>What you need</span><p>Answer a few emails from the title company; ID when they ask.</p></div><div><span>Helpful tip</span><p>Back taxes and liens are paid from the sale money at closing.</p></div></div></div><div class="x-tl-p" data-tlp="5" hidden><div class="x-tl-ph"><small>Closing day</small><b>Sign and get paid</b></div><div class="x-tl-g"><div><span>What happens</span><p>You sign the deed with the title company (in person or with a mobile notary) and are paid by check or wire.</p></div><div><span>What you need</span><p>Photo ID, keys, garage openers.</p></div><div><span>Helpful tip</span><p>You pick the date. About 30 to 45 days is typical; faster if title is clean.</p></div></div></div></div></div>
- </div>
- <div class="x-panel x-offer-cta reveal" id="intake"><div><div class="x-kick">Ready when you are</div><h3>Get your written offer</h3><p>About 2 minutes. A few questions and your photos if you have them. No obligation and no fees.</p></div><div class="x-cta"><a class="x-btn pri" href="offer.html">Get my written offer</a><a class="x-btn line" href="book.html">Book a 15-minute call</a></div></div>
- </div>
- <p class="x-fine">Photos: stock photos of typical properties, not a real property or listing. Closing numbers shown are an example. We buy as a principal and may assign our purchase contract to another buyer, as disclosed in writing.</p>
+ <h2 class="x-h2 reveal">Four steps from your address to closing day.</h2>
+ <p class="x-lede reveal">No repairs, no open houses, no fees to you. You see a written number before you decide anything.</p>
+ <ol class="x-hsteps">
+  <li class="reveal"><small>Day 1</small><b>Tell us about it</b><span>The address or parcel number and a few quick answers. Photos help but are optional. Form, text or call.</span></li>
+  <li class="reveal"><small>Days 1 to 4</small><b>Your written offer</b><span>We check recent sales nearby and email a clear cash number and the agreement. Saying no ends it.</span></li>
+  <li class="reveal"><small>When you are ready</small><b>Sign and pick the date</b><span>You get a plain-English assignment disclosure first. One visit for a buyer or inspector, at a time you pick.</span></li>
+  <li class="reveal"><small>Closing day</small><b>The title company pays you</b><span>A local title company clears any mortgage, liens or back taxes from the sale money and wires you the rest.</span></li>
+ </ol>
+ <div class="x-cta reveal" style="margin-top:30px"><a class="x-btn pri" href="offer.html">Get my written offer</a><a class="x-btn line" href="how-it-works.html">See the full walkthrough</a><a class="x-btn line" href="sample-offer.html">See a sample offer</a></div>
+ <p class="x-fine reveal" style="margin-top:22px">Investor, builder or lender? <a href="investors.html">See how our deals close and join the buyer list</a>.</p>
 </div></section>
 <script>
-(function(){document.querySelectorAll(".x-tl").forEach(function(T){var bs=T.querySelectorAll(".x-tl-i"),ps=T.querySelectorAll(".x-tl-p");
- bs.forEach(function(b){b.addEventListener("click",function(){var i=b.dataset.tli;bs.forEach(function(x){var on=x===b;x.classList.toggle("on",on);x.setAttribute("aria-selected",on)});ps.forEach(function(p){p.hidden=p.dataset.tlp!==i});
-  var F=document.querySelector('.x-flow[data-flow="'+T.dataset.tl+'"]');if(F&&F._go)F._go(+b.dataset.step);
-  b.scrollIntoView({block:"nearest",inline:"center"})})})})})();
-</script>
-<script>
-(function(){var bs=document.querySelectorAll("[data-kind]");bs.forEach(function(b){b.addEventListener("click",function(){var k=b.dataset.kind;
- bs.forEach(function(x){x.setAttribute("aria-selected",x===b)});document.querySelectorAll("[data-kpane]").forEach(function(p){p.hidden=p.dataset.kpane!==k});
- var r=document.querySelector('input[name="property_type"][value="'+(k==="land"?"Land":"House")+'"]');if(r)r.checked=true;window.dispatchEvent(new Event("scroll"))})});
- if(/[?&]kind=land/.test(location.search)){var l=document.querySelector('[data-kind="land"]');if(l)l.click()}})();
-</script>
-<script>
-/* Real photos: Unsplash License (free to use, no permission needed). Sources listed in img/PHOTO-CREDITS.md */
-var REAL={house:"https://images.unsplash.com/photo-1783628092605-6fc6fb2a3b8c?w=1200&h=750&fit=crop&crop=entropy&auto=format&q=70",front:"https://images.unsplash.com/photo-1787094535228-b4861050479a?w=1200&h=750&fit=crop&crop=entropy&auto=format&q=70",side:"https://images.unsplash.com/photo-1792628953895-5d46f431b402?w=1200&h=750&fit=crop&crop=entropy&auto=format&q=70",found:"https://images.unsplash.com/photo-1638368415561-76817f21655e?w=1200&h=750&fit=crop&crop=entropy&auto=format&q=70",yard:"https://images.unsplash.com/photo-1792628953670-e9e307fa546d?w=1200&h=750&fit=crop&crop=entropy&auto=format&q=70",ac:"https://images.unsplash.com/photo-1651474738521-efacfb201039?w=1200&h=750&fit=crop&crop=focalpoint&fp-x=0.7&fp-y=0.72&auto=format&q=70",laptop:"https://images.unsplash.com/photo-1575909812264-6902b55846ad?w=1200&h=750&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.56&fp-z=1.3&auto=format&q=72",showing:"https://images.unsplash.com/photo-1783114481815-f3b64b1aa2c0?w=1200&h=750&fit=crop&crop=entropy&auto=format&q=70",keys:"https://images.unsplash.com/photo-1741156386380-0236c72eb6f9?w=1200&h=750&fit=crop&crop=entropy&auto=format&q=70",end:"https://images.unsplash.com/photo-1714177167566-5b447b38f61c?w=1200&h=750&fit=crop&crop=entropy&auto=format&q=70"};
-(function(){
-function player(o){var stage=document.getElementById(o.stage);if(!stage)return;
- var cv=document.getElementById(o.canvas),cx=cv.getContext("2d"),poster=document.getElementById(o.poster),ld=document.getElementById(o.ld),nEl=document.getElementById(o.n),tEl=document.getElementById(o.t);
- var vf=o.vf?document.getElementById(o.vf):null,chip=o.chip?document.getElementById(o.chip):null,flash=o.flash?document.getElementById(o.flash):null;
- var items=[].slice.call(document.querySelectorAll(o.items)),frames={},started=false,N=o.N,shown=0,prev=0,fadeT=0,want=0,anim=0,lastKey="",lastDone=-1;
- var reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
- items.forEach(function(li){if(li.dataset.dur&&!li.querySelector(".x-dur")){var d=document.createElement("span");d.className="x-dur";d.innerHTML=li.dataset.dur;li.appendChild(d)}});
- var shots=items.map(function(li){return String(li.dataset.shots||li.dataset.f||"1").split(",").map(function(x){x=x.trim();return (x.indexOf("g:")===0||x.indexOf("u:")===0)?x:+x})});
- var NEED=[];shots.forEach(function(a){a.forEach(function(f){if(NEED.indexOf(f)<0)NEED.push(f)})});
- function fitRail(){items.forEach(function(li){var d=li.querySelector(".x-dur");li.style.removeProperty("min-height");if(d){var need=d.offsetTop+d.offsetHeight+56;if(li.offsetHeight<need)li.style.setProperty("min-height",need+"px","important")}})}
- function src(i){if(typeof i==="string"&&i.indexOf("u:")===0)return REAL[i.slice(2)];return typeof i==="string"?"img/guide/"+i.slice(2)+".webp":o.dir+("00"+i).slice(-3)+".webp"}
- function dr(im){var W=cv.width,H=cv.height,r=Math.max(W/im.naturalWidth,H/im.naturalHeight),w=im.naturalWidth*r,h=im.naturalHeight*r;cx.drawImage(im,(W-w)/2,(H-h)/2,w,h)}
- function load(i,cb){if(frames[i]){cb&&cb();return}var im=new Image();im.decoding="async";im.onload=function(){frames[i]=im;cb&&cb()};im.src=src(i)}
- function start(){if(started)return;started=true;var n=0;NEED.forEach(function(f){load(f,function(){n++;ld.style.width=(n/NEED.length*100)+"%";if(n===NEED.length)ld.style.opacity=0;if(f===want)go(want)})})}
- function paint(){anim=0;var t=reduce?1:Math.min(1,(performance.now()-fadeT)/380);cx.globalAlpha=1;if(prev&&frames[prev]&&t<1){dr(frames[prev]);cx.globalAlpha=t*t*(3-2*t)}if(frames[shown])dr(frames[shown]);cx.globalAlpha=1;poster.style.visibility="hidden";if(t<1)anim=requestAnimationFrame(paint)}
- function go(f){want=f;if(!frames[f]||f===shown)return;prev=shown;shown=f;fadeT=performance.now();if(!anim)anim=requestAnimationFrame(paint)}
- function compute(){if(stage.offsetParent===null)return;start();
-  var mid=window.innerHeight*(window.innerWidth<=900?0.7:0.55),idx=0,p=0;
-  for(var i=0;i<items.length;i++){var r=items[i].getBoundingClientRect();if(r.top<=mid){idx=i;p=Math.max(0,Math.min(0.999,(mid-r.top)/Math.max(1,r.height)))}}
-  var a=shots[idx],k=Math.min(a.length-1,Math.floor(p*a.length));go(a[k]);
-  var li=items[idx],key=idx+":"+k;
-  if(key!==lastKey){lastKey=key;
-   items.forEach(function(x,j){x.classList.toggle("on",j===idx);x.classList.toggle("done",j<idx)});nEl.textContent=idx+1;
-   var cap=li.dataset.cap,list=[].slice.call(li.querySelectorAll(".x-shotlist>li"));
-   items.forEach(function(x,j){if(j!==idx)[].forEach.call(x.querySelectorAll(".x-shotlist>li"),function(s){s.classList.toggle("done",j<idx);s.classList.remove("on")})});
-   if(list.length){list.forEach(function(s,j){s.classList.toggle("on",j===k);s.classList.toggle("done",j<k)});cap=list[k].dataset.tip;if(chip)chip.textContent="Shot "+(k+1)+" of "+list.length+": "+list[k].querySelector("b").textContent;
-    if(lastDone>=0&&k>lastDone&&flash&&!reduce){flash.classList.remove("go");void flash.offsetWidth;flash.classList.add("go")}lastDone=k}else lastDone=-1;
-   if(vf)vf.classList.toggle("on",!!li.dataset.vf);if(o.screen){var sc=document.getElementById(o.screen);if(sc)sc.classList.toggle("on",!!li.dataset.screen)}tEl.textContent=cap;
-   var tb=document.querySelectorAll('.x-tl[data-tl="'+o.kind+'"] .x-tl-i'),bb=null;tb.forEach(function(b){if(+b.dataset.step<=idx)bb=b});if(bb&&!bb.classList.contains("on")){tb.forEach(function(x){x.classList.toggle("on",x===bb);x.setAttribute("aria-selected",x===bb)});var P=bb.closest(".x-tl");P.querySelectorAll(".x-tl-p").forEach(function(q){q.hidden=q.dataset.tlp!==bb.dataset.tli})}}}
- var rq=0;function onScroll(){if(rq)return;rq=requestAnimationFrame(function(){rq=0;compute()})}
- if("IntersectionObserver" in window){new IntersectionObserver(function(es){if(es[0].isIntersecting)start()},{rootMargin:"1200px 0px"}).observe(stage)}
- window.addEventListener("scroll",onScroll,{passive:true});window.addEventListener("resize",function(){fitRail();onScroll()});window.addEventListener("load",function(){fitRail();onScroll()});
- document.addEventListener("click",function(e){if(e.target.closest&&e.target.closest("[data-kind]"))setTimeout(function(){fitRail();onScroll()},60)});
- fitRail();onScroll()}
-if("IntersectionObserver" in window){var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var f=e.target,sib=[].slice.call(f.parentNode.children);setTimeout(function(){f.classList.add("in")},sib.indexOf(f)*90);cio.unobserve(f)}})},{threshold:.2});document.querySelectorAll(".x-collage figure").forEach(function(f){cio.observe(f)})}else document.querySelectorAll(".x-collage figure").forEach(function(f){f.classList.add("in")});
-})();
-</script>
-<script>
-(function(){
-var panes=document.querySelectorAll(".x-path-pane"),tabs=document.querySelectorAll(".x-who button");
-function path(p,scroll){panes.forEach(function(x){x.hidden=x.dataset.pane!==p});tabs.forEach(function(t){t.setAttribute("aria-selected",t.dataset.path===p);t.classList.toggle("on",t.dataset.path===p)});
- if(scroll){document.getElementById("start").scrollIntoView({behavior:"smooth",block:"start"})}}
-tabs.forEach(function(t){t.addEventListener("click",function(){path(t.dataset.path,false)})});
-var qf=document.getElementById("quick");if(qf)qf.addEventListener("submit",function(e){e.preventDefault();var v=document.getElementById("q_addr").value.trim();HA.go("offer.html"+(v?"?addr="+encodeURIComponent(v):""),qf)});
-var q=new URLSearchParams(location.search),start=q.get("start");
-if(start==="investor"||location.hash==="#jv-form"||location.hash==="#investors"){path("investor");if(location.hash==="#investors")setTimeout(function(){document.getElementById("start").scrollIntoView({block:"start"})},350);if(location.hash==="#jv-form")setTimeout(function(){var j=document.getElementById("jv-form");if(j)j.scrollIntoView({block:"start"})},350)}else{path("seller");if(start==="seller"||location.hash==="#intake"){location.replace("offer.html"+location.search)}else if(location.hash==="#call"){location.replace("book.html"+location.search)}}
-})();
+(function(){var qf=document.getElementById("quick");if(qf)qf.addEventListener("submit",function(e){e.preventDefault();var v=document.getElementById("q_addr").value.trim();HA.go("offer.html"+(v?"?addr="+encodeURIComponent(v):""),qf)});
+if(/[?&]start=investor/.test(location.search)||location.hash==="#jv-form"||location.hash==="#investors")location.replace("investors.html"+(location.hash==="#jv-form"?"#jv-form":""))})();
 </script>
 
 <section class="x-sec x-dark" id="compare"><div class="x-wrap">
@@ -350,7 +110,7 @@ if(start==="investor"||location.hash==="#jv-form"||location.hash==="#investors")
  <p class="x-lede reveal">Pick your state to see how a sale works there and get your written offer.</p>
  <div class="x-mk2">
   <div class="x-mcol"><div class="x-mhead"><small>Houses</small><span>Any condition, any situation</span></div><a class="x-mcard reveal" href="texas-houses.html"><img src="img/house2.webp" alt="A brick family house in Texas" loading="lazy" decoding="async" width="1200" height="750"><div><h3>Texas</h3><p>Houston (Harris, Fort Bend, Montgomery, Brazoria and Galveston counties), Dallas-Fort Worth (Dallas and Tarrant) and the rest of Texas.</p><span class="x-mgo">Texas houses <i aria-hidden="true">&rarr;</i></span></div></a><a class="x-mcard reveal" href="tennessee-houses.html"><img src="https://images.unsplash.com/photo-1750569449345-45b897ea2190?w=1200&h=750&fit=crop&auto=format&q=70" alt="A brick house with a green garden" loading="lazy" decoding="async" width="1200" height="750"><div><h3>Tennessee</h3><p>Memphis and Shelby County first, then Bartlett, Germantown, Collierville and Cordova, with our local joint-venture partner.</p><span class="x-mgo">Tennessee houses <i aria-hidden="true">&rarr;</i></span></div></a><a class="x-mcard reveal" href="montana-houses.html"><img src="https://images.unsplash.com/photo-1621001278370-30926cc21cc8?w=1200&h=750&fit=crop&auto=format&q=70" alt="A white farmhouse in golden Montana grass" loading="lazy" decoding="async" width="1200" height="750"><div><h3>Montana</h3><p>Billings and Yellowstone County first, including Laurel, Lockwood and Shepherd. Houses elsewhere in Montana considered.</p><span class="x-mgo">Montana houses <i aria-hidden="true">&rarr;</i></span></div></a></div>
-  <div class="x-mcol"><div class="x-mhead"><small>Land</small><span>Lots, acreage and infill lots</span></div><a class="x-mcard reveal" href="texas-land.html"><img src="img/land1.webp" alt="Open Texas acreage at sunset" loading="lazy" decoding="async" width="1200" height="750"><div><h3>Texas</h3><p>Lots and acreage in Liberty County first, then Montgomery, San Jacinto and the rest of Southeast Texas. Infill lots in town too.</p><span class="x-mgo">Texas land <i aria-hidden="true">&rarr;</i></span></div></a><a class="x-mcard reveal" href="tennessee-land.html"><img src="https://images.unsplash.com/photo-1684596739776-33ece767ca53?w=1200&h=750&fit=crop&auto=format&q=70" alt="A green Tennessee pasture with a fence along the road" loading="lazy" decoding="async" width="1200" height="750"><div><h3>Tennessee</h3><p>Lots and acreage around Memphis: Shelby, Fayette and Tipton counties, with our local joint-venture partner. Infill lots in town too.</p><span class="x-mgo">Tennessee land <i aria-hidden="true">&rarr;</i></span></div></a><a class="x-mcard reveal" href="montana-land.html"><img src="https://images.unsplash.com/photo-1724619827554-2794f1967052?w=1200&h=750&fit=crop&auto=format&q=70" alt="Hay field with the Montana mountains behind it" loading="lazy" decoding="async" width="1200" height="750"><div><h3>Montana</h3><p>Acreage and lots in Flathead County first: Kalispell, Columbia Falls, Bigfork and the Whitefish area. Ranch and timber parcels considered.</p><span class="x-mgo">Montana land <i aria-hidden="true">&rarr;</i></span></div></a></div>
+  <div class="x-mcol"><div class="x-mhead"><small>Land</small><span>Lots, acreage and infill lots</span></div><a class="x-mcard reveal" href="texas-land.html"><img src="img/land1.webp" alt="Open Texas acreage at sunset" loading="lazy" decoding="async" width="1200" height="750"><div><h3>Texas</h3><p>Lots and acreage in Liberty County first, then San Jacinto, Polk, Grimes, Montgomery and the rest of Southeast Texas. Infill lots in town too.</p><span class="x-mgo">Texas land <i aria-hidden="true">&rarr;</i></span></div></a><a class="x-mcard reveal" href="tennessee-land.html"><img src="https://images.unsplash.com/photo-1684596739776-33ece767ca53?w=1200&h=750&fit=crop&auto=format&q=70" alt="A green Tennessee pasture with a fence along the road" loading="lazy" decoding="async" width="1200" height="750"><div><h3>Tennessee</h3><p>Lots and acreage around Memphis: Shelby, Fayette and Tipton counties, with our local joint-venture partner. Infill lots in town too.</p><span class="x-mgo">Tennessee land <i aria-hidden="true">&rarr;</i></span></div></a><a class="x-mcard reveal" href="montana-land.html"><img src="https://images.unsplash.com/photo-1724619827554-2794f1967052?w=1200&h=750&fit=crop&auto=format&q=70" alt="Hay field with the Montana mountains behind it" loading="lazy" decoding="async" width="1200" height="750"><div><h3>Montana</h3><p>Acreage and lots in Flathead County first: Kalispell, Columbia Falls, Bigfork and the Whitefish area. Ranch and timber parcels considered.</p><span class="x-mgo">Montana land <i aria-hidden="true">&rarr;</i></span></div></a></div>
  </div>
  <a class="x-mother reveal" href="offer.html"><b>Somewhere else?</b><span>Send the address or parcel number. If we cannot buy it, we will tell you so and why.</span><i>Ask about my property <em aria-hidden="true">&rarr;</em></i></a>
 </div></section>
@@ -375,7 +135,7 @@ if(start==="investor"||location.hash==="#jv-form"||location.hash==="#investors")
     <h2>Buyers &amp; builders list</h2>
     <form class="form" name="buyers" method="POST" action="thanks.html?list=1" data-netlify="true" netlify-honeypot="bot-field" data-steps="2">
       <input type="hidden" name="form-name" value="buyers">
-      <input type="hidden" name="consent_version" value="Hearth Acre consent v2 2026-10-01">
+      <input type="hidden" name="consent_version" value="Hearth Acre consent v3 2026-12-01">
       <input type="hidden" name="submitted_at" value="">
       <p class="hp"><label>Leave this empty <input name="bot-field"></label></p>
       <p class="lead">Builders, investors and land buyers: off-market houses and lots go to this private list first. Tell us your buy box so you only hear about deals that fit.</p>
@@ -384,17 +144,18 @@ if(start==="investor"||location.hash==="#jv-form"||location.hash==="#investors")
         <div class="q"><span class="lab">What do you buy?</span>
           <div class="chips"><label><input type="radio" name="buys" value="Houses" required><span>Houses</span></label><label><input type="radio" name="buys" value="Land"><span>Land</span></label><label><input type="radio" name="buys" value="Both"><span>Both</span></label></div></div>
         <div class="q"><span class="lab">Where? <span class="opt">(pick any)</span></span>
-          <div class="chips"><label><input type="checkbox" name="areas" value="Harris (Houston)"><span>Harris (Houston)</span></label><label><input type="checkbox" name="areas" value="Fort Bend"><span>Fort Bend</span></label><label><input type="checkbox" name="areas" value="Dallas"><span>Dallas</span></label><label><input type="checkbox" name="areas" value="Tarrant (Fort Worth)"><span>Tarrant (Fort Worth)</span></label><label><input type="checkbox" name="areas" value="Montgomery"><span>Montgomery</span></label><label><input type="checkbox" name="areas" value="Brazoria"><span>Brazoria</span></label><label><input type="checkbox" name="areas" value="Galveston"><span>Galveston</span></label><label><input type="checkbox" name="areas" value="Liberty"><span>Liberty</span></label><label><input type="checkbox" name="areas" value="Memphis, TN"><span>Memphis, TN</span></label></div>
+          <div class="chips"><label><input type="checkbox" name="areas" value="Harris (Houston)"><span>Harris (Houston)</span></label><label><input type="checkbox" name="areas" value="Fort Bend"><span>Fort Bend</span></label><label><input type="checkbox" name="areas" value="Dallas"><span>Dallas</span></label><label><input type="checkbox" name="areas" value="Tarrant (Fort Worth)"><span>Tarrant (Fort Worth)</span></label><label><input type="checkbox" name="areas" value="Montgomery"><span>Montgomery</span></label><label><input type="checkbox" name="areas" value="Brazoria"><span>Brazoria</span></label><label><input type="checkbox" name="areas" value="Galveston"><span>Galveston</span></label><label><input type="checkbox" name="areas" value="Liberty"><span>Liberty</span></label><label><input type="checkbox" name="areas" value="San Jacinto"><span>San Jacinto</span></label><label><input type="checkbox" name="areas" value="Polk"><span>Polk</span></label><label><input type="checkbox" name="areas" value="Grimes"><span>Grimes</span></label><label><input type="checkbox" name="areas" value="Waller"><span>Waller</span></label><label><input type="checkbox" name="areas" value="Yellowstone (Billings), MT"><span>Yellowstone (Billings), MT</span></label><label><input type="checkbox" name="areas" value="Flathead, MT"><span>Flathead, MT</span></label><label><input type="checkbox" name="areas" value="Memphis, TN"><span>Memphis, TN</span></label></div>
           <input type="text" name="areas_other" aria-label="Other counties, states or ZIP codes" placeholder="Other areas or ZIP codes" style="margin-top:8px"></div>
         <div class="row2"><div class="q"><label for="b_min">Price from</label><input type="text" id="b_min" name="price_min" inputmode="decimal" placeholder="$"></div><div class="q"><label for="b_max">Price to</label><input type="text" id="b_max" name="price_max" inputmode="decimal" placeholder="$"></div></div>
         <div class="q"><label for="b_box">Lot size or house type</label><input type="text" id="b_box" name="buy_box" placeholder="e.g. 3-bed rehabs, duplex, triplex or quad, or 1-5 acre lots"></div>
+        <div class="row2"><div class="q"><label for="b_acres">Land: min acres <span class="opt">(optional)</span></label><input type="text" id="b_acres" name="min_acres" inputmode="decimal" placeholder="e.g. 5"></div><div class="q"><label for="b_ppa">Land: max price per acre <span class="opt">(optional)</span></label><input type="text" id="b_ppa" name="max_price_per_acre" inputmode="decimal" placeholder="$"></div></div>
         <div class="row2"><div class="q"><label for="b_fund">How you close</label><select id="b_fund" name="funding"><option>Cash</option><option>Hard money</option><option>Conventional</option><option>Other</option></select></div>
           <div class="q"><label for="b_days">How fast</label><select id="b_days" name="close_days"><option>7 days</option><option>14 days</option><option>30 days</option><option>30+ days</option></select></div></div>
       </fieldset>
       <fieldset data-step="2">
         <div class="row2"><div class="q"><label for="b_name">Your name</label><input type="text" id="b_name" name="name" autocomplete="name" required></div><div class="q"><label for="b_co">Company <span class="opt">(optional)</span></label><input type="text" id="b_co" name="company" autocomplete="organization"></div></div>
         <div class="row2"><div class="q"><label for="b_phone">Phone</label><input type="tel" id="b_phone" name="phone" autocomplete="tel" required></div><div class="q"><label for="b_email">Email</label><input type="email" id="b_email" name="email" autocomplete="email" required></div></div>
-        <div class="q"><label for="b_pof">Proof of funds available?</label><select id="b_pof" name="proof_of_funds"><option>Yes, on request</option><option>Not yet</option></select></div>
+        <div class="q"><label for="b_pof">Proof of funds available? <span class="opt">(we ask for it, or a lender letter, before we send an address)</span></label><select id="b_pof" name="proof_of_funds"><option>Yes, on request</option><option>Not yet</option></select></div>
         <label class="consent"><input type="checkbox" name="consent_automated" value="yes"><span>It's also OK to send me deal alerts by automated text. Not required to join; reply STOP anytime.</span></label>
         <label class="consent"><input type="checkbox" name="consent_list" value="yes" required><span>Add me to the Hearth Acre Investments private deal list. Thiep Weang (Hearth Acre Investments) may email, call or text me about properties that fit my buy box. I can ask to be removed anytime.</span></label>
       </fieldset>
@@ -407,7 +168,7 @@ if(start==="investor"||location.hash==="#jv-form"||location.hash==="#investors")
     <h2>Get my cash offer</h2>
     <form class="form" name="offer" method="POST" action="thanks.html" data-netlify="true" netlify-honeypot="bot-field" data-steps="3">
       <input type="hidden" name="form-name" value="offer">
-      <input type="hidden" name="consent_version" value="Hearth Acre consent v2 2026-10-01">
+      <input type="hidden" name="consent_version" value="Hearth Acre consent v3 2026-12-01">
       <input type="hidden" name="submitted_at" value="">
       <p class="hp"><label>Leave this empty <input name="bot-field"></label></p>
       <p class="lead">No obligation, no fees to you. Your details stay with us; we never sell them.</p>
@@ -431,7 +192,7 @@ if(start==="investor"||location.hash==="#jv-form"||location.hash==="#investors")
         <div class="q"><label for="o_name">Your name</label><input type="text" id="o_name" name="name" autocomplete="name" required></div>
         <div class="row2"><div class="q"><label for="o_phone">Best phone</label><input type="tel" id="o_phone" name="phone" autocomplete="tel" required></div>
           <div class="q"><label for="o_email">Email <span class="opt">(optional)</span></label><input type="email" id="o_email" name="email" autocomplete="email"></div></div>
-        <label class="consent"><input type="checkbox" name="consent_automated" value="yes"><span>It's also OK to send me automated texts or use a recorded or AI voice for updates about my property. Not required to get an offer; reply STOP anytime.</span></label>
+        <label class="consent"><input type="checkbox" name="consent_automated" value="yes"><span>It's also OK to send me automated texts with updates about my property. Not required to get an offer; reply STOP anytime.</span></label>
         <label class="consent"><input type="checkbox" name="consent_contact" value="yes" required><span>I agree that Thiep Weang (Hearth Acre Investments) may call or text me at the number above about my property. Consent isn't required to sell. I can say or reply STOP anytime.</span></label>
       </fieldset>
       <div class="err" role="alert"></div>
@@ -503,55 +264,5 @@ document.querySelectorAll(".reveal").forEach(function(el){io.observe(el)});})();
 </script>
 <script>(function(){try{var r=document.referrer||"direct";var q=location.search||"";document.querySelectorAll(".ha-ref").forEach(function(e){e.value=r});document.querySelectorAll(".ha-utm").forEach(function(e){e.value=q});}catch(e){}})();</script>
 <script>document.querySelectorAll('a[href="#investors"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var b=document.querySelector('#start [data-path="investor"]');if(b)b.click();var t=document.getElementById("start");if(t)t.scrollIntoView({behavior:"smooth",block:"start"})})});</script>
-<script>
-/* How it works v6: the card that reaches the top of its stack is the current shot */
-(function(){
-var REAL_ON=false;
-function flow(root){
- var kind=root.dataset.flow,stage=root.querySelector(".x-flow-stage"),wrap=root.querySelector(".x-flow-stagewrap"),list=root.querySelector(".x-fs-list"),rail=root.querySelector(".x-fs-rail"),fill=rail.querySelector("i");
- var steps=[].slice.call(root.querySelectorAll(".x-fs")),imgs={};[].forEach.call(stage.querySelectorAll("img.ph"),function(im){imgs[im.dataset.k]=im});
- var ovs={};[].forEach.call(stage.querySelectorAll("[data-ov]"),function(o){ovs[o.dataset.ov]=o});
- var vf=stage.querySelector(".x-vf"),chip=stage.querySelector(".x-vf-chip"),fn=stage.querySelector(".x-fn"),ft=stage.querySelector(".x-ft");
- var loaded=false,last="";
- rail.style.display="none";
- var segs=steps.map(function(s,i){if(i===steps.length-1)return null;var d=document.createElement("div");d.className="x-fs-seg";d.setAttribute("aria-hidden","true");d.innerHTML="<i></i>";s.appendChild(d);return d});
- steps.forEach(function(s){var sv=s.querySelector(".x-fs-badge svg");if(sv&&!sv.querySelector(".ok")){var ns="http://www.w3.org/2000/svg",pth=document.createElementNS(ns,"path");pth.setAttribute("class","ok");pth.setAttribute("d","M31.5,46.5 l6,6 l11,-12");sv.appendChild(pth)}});
- var GAP=12;
- function layout(){if(root.offsetParent===null)return;steps.forEach(function(s,i){var d=segs[i];if(!d)return;var b=s.querySelector(".x-fs-badge").getBoundingClientRect(),n=steps[i+1].querySelector(".x-fs-badge").getBoundingClientRect(),sr=s.getBoundingClientRect();
-  var top=b.top+b.height*.83+GAP,bot=n.top+n.height*.05-GAP;d.style.top=(top-sr.top)+"px";d.style.height=Math.max(0,bot-top)+"px";d.style.left=(b.left+b.width/2-2-sr.left)+"px";var n=Math.max(0,Math.floor((bot-top+7)/17));if(d._n!==n){d._n=n;d._k=-1;d.innerHTML=new Array(n+1).join("<b></b>")}})}
- function load(){if(loaded)return;loaded=true;for(var k in imgs){var im=imgs[k];if(im.dataset.src){im.src=im.dataset.src;im.removeAttribute("data-src")}}}
- function px(v){var d=document.createElement("div");d.style.cssText="position:absolute;visibility:hidden;height:"+v;root.appendChild(d);var h=d.offsetHeight;d.remove();return h}
- function compute(){
-  if(root.offsetParent===null)return;
-  var st=px("var(--st)"),T=st+30,si=0,k=0;
-  for(var i=0;i<steps.length;i++){if(steps[i].getBoundingClientRect().top<=T)si=i}
-  var cards=[].slice.call(steps[si].querySelectorAll(".x-card"));
-  for(var j=0;j<cards.length;j++){if(cards[j].getBoundingClientRect().top<=st+j*12+3)k=j}
-  /* each dash turns orange on its own as the reading line passes it; dashes never move, so it stays smooth on phones */segs.forEach(function(d){if(!d||!d._n)return;var r=d.getBoundingClientRect(),k=Math.max(0,Math.min(d._n,Math.floor((Math.max(T,innerHeight*.62)-r.top+10)/17)));if(k===d._k)return;d._k=k;var c=d.children;for(var z=0;z<c.length;z++)c[z].classList.toggle("lit",z<k)});
-  var key=si+":"+k;if(key===last)return;last=key;
-  steps.forEach(function(s,x){s.classList.toggle("on",x===si);s.classList.toggle("done",x<si);
-   [].forEach.call(s.querySelectorAll(".x-card"),function(c,y){c.classList.toggle("on",x===si&&y===k);c.classList.toggle("done",x<si||(x===si&&y<=k))})});
-  var c=cards[k],want=c.dataset.img;
-  for(var q in imgs)imgs[q].classList.toggle("on",q===want);
-  for(var o in ovs)ovs[o].classList.toggle("on",o===c.dataset.ov);
-  var multi=steps[si].hasAttribute("data-shots");
-  vf.classList.toggle("on",multi);if(multi)chip.textContent="Photo "+(k+1)+" of "+cards.length+": "+c.querySelector("b").textContent;
-  fn.textContent=si+1;ft.textContent=c.dataset.cap||steps[si].dataset.cap;
-  var tb=document.querySelectorAll('.x-tl[data-tl="'+kind+'"] .x-tl-i'),bb=null;tb.forEach(function(b){if(+b.dataset.step<=si)bb=b});
-  if(bb&&!bb.classList.contains("on")){tb.forEach(function(x){x.classList.toggle("on",x===bb);x.setAttribute("aria-selected",x===bb)});var P=bb.closest(".x-tl");P.querySelectorAll(".x-tl-p").forEach(function(p){p.hidden=p.dataset.tlp!==bb.dataset.tli})}
- }
- var rq=0;function on(){if(rq)return;rq=requestAnimationFrame(function(){rq=0;compute()})}
- layout();if("ResizeObserver" in window)new ResizeObserver(function(){layout();on()}).observe(list);
- root.addEventListener("toggle",function(){layout();on()},true);
- if("IntersectionObserver" in window){new IntersectionObserver(function(es){if(es[0].isIntersecting)load()},{rootMargin:"1500px 0px"}).observe(root)}else load();
- window.addEventListener("scroll",on,{passive:true});var lw=innerWidth;window.addEventListener("resize",function(){if(innerWidth===lw)return;lw=innerWidth;last="";layout();on()});/* phones fire resize when the address bar hides; only a real width change needs a relayout */
- document.addEventListener("click",function(e){if(e.target.closest&&e.target.closest("[data-kind]")){setTimeout(function(){load();last="";layout();compute()},60)}});
- compute();
- 
- root._c=function(){layout();last="";compute()};root._go=function(i){var s=steps[i];if(s)window.scrollTo({top:s.getBoundingClientRect().top+scrollY-px("var(--st)")+10,behavior:"smooth"})};
-}
-document.querySelectorAll(".x-flow").forEach(flow);
-})();
-</script>
 </body>
 </html>

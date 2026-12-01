@@ -21,7 +21,7 @@
 - [Home](https://hearthacre.netlify.app/us.html)
 - [Get a written offer](https://hearthacre.netlify.app/offer.html)
 - [How it works](https://hearthacre.netlify.app/how-it-works.html)
-- [Where we buy](https://hearthacre.netlify.app/where-we-buy.html): [Texas houses](https://hearthacre.netlify.app/texas-houses.html), [Texas land](https://hearthacre.netlify.app/texas-land.html), [Tennessee houses](https://hearthacre.netlify.app/tennessee-houses.html), [Tennessee land](https://hearthacre.netlify.app/tennessee-land.html), [Montana houses](https://hearthacre.netlify.app/montana-houses.html), [Montana land](https://hearthacre.netlify.app/montana-land.html)
+- [Where we buy](https://hearthacre.netlify.app/where-we-buy.html): [Texas houses](https://hearthacre.netlify.app/texas-houses.html), [Texas land](https://hearthacre.netlify.app/texas-land.html), [Houston houses](https://hearthacre.netlify.app/houston-houses.html), [Liberty County land](https://hearthacre.netlify.app/liberty-county-land.html), [Tennessee houses](https://hearthacre.netlify.app/tennessee-houses.html), [Tennessee land](https://hearthacre.netlify.app/tennessee-land.html), [Montana houses](https://hearthacre.netlify.app/montana-houses.html), [Montana land](https://hearthacre.netlify.app/montana-land.html)
 - [Reasons to sell](https://hearthacre.netlify.app/reasons-to-sell.html)
 - [Selling direct vs. listing](https://hearthacre.netlify.app/why-direct.html)
 - [About Thiep Weang](https://hearthacre.netlify.app/about.html)
@@ -29,3 +29,4 @@
 - [Investors, builders and buyers](https://hearthacre.netlify.app/investors.html)
 - [Book a call or video walkthrough](https://hearthacre.netlify.app/book.html)
 - [Privacy and consent](https://hearthacre.netlify.app/privacy)
+- [Sample written offer and assignment disclosure](https://hearthacre.netlify.app/sample-offer.html)

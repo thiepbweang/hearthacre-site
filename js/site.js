@@ -24,3 +24,9 @@ panel.addEventListener("click",function(e){if(e.target.closest("a")){panel.hidde
 /* Load the assistant after the page is idle so it never slows the first paint */
 (function(){function go(){if(document.querySelector('script[src="js/chat.js"]'))return;var s=document.createElement("script");s.src="js/chat.js";s.defer=true;document.body.appendChild(s)}
 if("requestIdleCallback"in window)requestIdleCallback(go,{timeout:2500});else setTimeout(go,1500)})();
+/* Phone bottom bar: stay out of the way while the hero address box is on screen, and while typing in a form */
+(function(){var bar=document.querySelector(".x-mbar");if(!bar)return;var hero=document.getElementById("quick"),seen=false,typing=false;
+function set(){bar.classList.toggle("away",seen||typing)}
+if(hero&&"IntersectionObserver"in window){new IntersectionObserver(function(e){seen=e[0].isIntersecting;set()},{rootMargin:"0px 0px -40px 0px"}).observe(hero);seen=true;set()}
+document.addEventListener("focusin",function(e){if(e.target.matches("input,textarea,select")){typing=true;set()}});
+document.addEventListener("focusout",function(){typing=false;setTimeout(set,150)})})();
