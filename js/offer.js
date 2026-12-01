@@ -4,7 +4,7 @@ var f=document.querySelector('form[name="seller-intake"]');if(!f)return;
 var steps=[].slice.call(f.querySelectorAll("fieldset[data-s]")),bars=[].slice.call(f.querySelectorAll(".x-iprog i")),cur=0,go=f.querySelector(".go"),back=f.querySelector(".back"),err=f.querySelector(".err");
 var box=document.getElementById("intake");
 function openIntake(){box.classList.add("open")}
-function show(i){cur=i;steps.forEach(function(s,k){s.hidden=k!==i});bars.forEach(function(b,k){b.classList.toggle("on",k<=i)});back.style.visibility=i?"visible":"hidden";go.textContent=i<steps.length-1?"Next":"Send and see my best option";err.textContent=""}
+function show(i){cur=i;steps.forEach(function(s,k){s.hidden=k!==i});bars.forEach(function(b,k){b.classList.toggle("on",k<=i)});back.style.visibility=i?"visible":"hidden";back.style.display=i?"":"none";go.textContent=i<steps.length-1?"Next":"Send and see my best option";err.textContent=""}
 function valid(i){var bad=null;steps[i].querySelectorAll("input[required],select[required]").forEach(function(el){if(!bad&&!el.checkValidity())bad=el});
  if(bad){err.textContent=bad.type==="checkbox"?"Please check the consent box to continue.":bad.type==="radio"?"Please pick one option for each question.":"Please fill in the highlighted field.";try{bad.focus()}catch(x){}return false}return true}
 back.onclick=function(){if(cur>0)show(cur-1)};
