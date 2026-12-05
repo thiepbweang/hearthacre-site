@@ -967,3 +967,6 @@ main a[href^="mailto:"]{overflow-wrap:anywhere}
 .x-brand{flex-shrink:0;margin-right:10px}
 @media(min-width:1241px) and (max-width:1499px){.x-subpage .x-brand .x-word{height:34px}.x-subpage .x-brand img{width:48px;height:48px}.x-subpage .x-nav nav a{padding:8px 9px}}
 @media(min-width:1241px) and (max-width:1319px){.x-subpage .x-nav .x-back span{display:none}.x-subpage .x-nav .x-back{padding:6px}}
+/* Luxury page: two-up fact cards and a three-up contact row, both stack on phones */
+.x-facts2.x-f2{grid-template-columns:repeat(2,1fr)}.x-req.x-req3{grid-template-columns:repeat(3,1fr)}.x-req3 a{overflow-wrap:anywhere}
+@media(max-width:900px){.x-facts2.x-f2,.x-req.x-req3{grid-template-columns:1fr}}
