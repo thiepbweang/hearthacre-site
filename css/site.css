@@ -145,6 +145,7 @@ body{margin:0;background:var(--bone2);color:var(--ink);font:16.5px/1.65 var(--sa
 .x-hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
 .x-hero .bg{position:absolute;inset:0;background:url(../img/hero.webp) center/cover;transform:scale(1.06);animation:kb 22s ease-out forwards}
 @keyframes kb{to{transform:scale(1)}}
+@media(max-width:700px) and (max-resolution:2.4dppx){.x-hero .bg{background-image:url(../img/hero-1200.webp)}}
 .x-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,30,24,.55) 0%,rgba(15,30,24,.25) 38%,rgba(15,30,24,.88) 100%)}
 .x-hero .x-wrap{position:relative;z-index:2;padding-bottom:110px;padding-top:160px;width:100%}
 .x-hero h1{font:500 clamp(44px,7vw,92px)/1.0 var(--serif);letter-spacing:-.03em;margin:18px 0 22px;max-width:15ch}
