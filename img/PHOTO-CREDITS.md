@@ -39,4 +39,4 @@ All are from Unsplash under the Unsplash License (free for commercial use, no pe
 
 Drawn for this site (SVG), not photos: written offer, settlement statement, wire notice, tax bill and AC / water heater sticker close-ups. Every one is marked SAMPLE and uses made-up names, numbers and companies.
 
-- `img/luxury-hero.webp`: Unsplash, photo-1600585154340-be6161a56a0c, served from images.unsplash.com under the Unsplash License (free for commercial use, no attribution required). Stock photo of a modern new-build home, not a property Hearth Acre bought or sold. Used on luxury.html (hero) and us.html (#luxury band).
+- `img/luxury-hero.webp`: Unsplash, photo-1600585154340-be6161a56a0c, served from images.unsplash.com under the Unsplash License (free for commercial use, no attribution required). Stock photo of a modern new-build home, not a property Hearth Acre bought or sold. Used on luxury.html (hero) and us.html (#luxury band). `img/luxury-og.jpg` is a 1200x630 crop of the same photo, used as the luxury.html link-preview image.
