@@ -5,7 +5,7 @@ function from(el){var s=el&&el.closest?el.closest("section[id],header[id],div.x-
 function save(el){try{sessionStorage.setItem("ha_back",JSON.stringify({p:(location.pathname.split("/").pop()||"us.html")+location.search,h:from(el),y:Math.round(scrollY)}))}catch(x){}}
 HA.go=function(url,el){save(el);location.href=url};
 document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var h=a.getAttribute("href")||"";if(/^(?!us\.html)[a-z-]+\.html/.test(h)&&!a.hasAttribute("data-back"))save(a)},true);
-var NAMES={top:"the top",situations:"Reasons to sell",walkthrough:"How it works",markets:"Where we buy",compare:"Why sell direct",about:"About",faq:"Questions",buyers:"Buyer list",houses:"Houses",land:"Land",steps:"How it works",facts:"Good to know","offer-form":"the form",investors:"Investors"};
+var NAMES={top:"the top",luxury:"High-value homes",situations:"Reasons to sell",walkthrough:"How it works",markets:"Where we buy",compare:"Why sell direct",about:"About",faq:"Questions",buyers:"Buyer list",houses:"Houses",land:"Land",steps:"How it works",facts:"Good to know","offer-form":"the form",investors:"Investors"};
 document.querySelectorAll("[data-back]").forEach(function(b){var s=null;try{s=JSON.parse(sessionStorage.getItem("ha_back"))}catch(x){}
  var ref=document.referrer,same=ref&&ref.indexOf(location.origin)===0&&ref.split("#")[0]!==location.href.split("#")[0];
  if(s&&s.h&&NAMES[s.h]){var lab=b.querySelector("span");if(lab)lab.innerHTML="Back<span class=\"x-bk-to\"> to "+NAMES[s.h]+"</span>";b.setAttribute("aria-label","Back to "+NAMES[s.h])}
