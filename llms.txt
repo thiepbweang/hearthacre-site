@@ -33,3 +33,19 @@
 - [Book a call or video walkthrough](https://hearthacre.netlify.app/book.html)
 - [Privacy and consent](https://hearthacre.netlify.app/privacy)
 - [Sample written offer and assignment disclosure](https://hearthacre.netlify.app/sample-offer.html)
+
+## Local guides
+
+- [All local guides](https://hearthacre.netlify.app/guides.html)
+- [Sell an inherited house in Harris County](https://hearthacre.netlify.app/sell-inherited-house-harris-county.html): Inherited a house in Houston or Harris County? Get a written cash offer, as is, with no repairs or commissions. A local title company closes on your timeline.
+- [Sell a house in probate in Texas](https://hearthacre.netlify.app/sell-house-probate-texas.html): Selling a house that is in probate or an estate in Texas? Plain answers on who can sign, what title needs, and how a cash offer with a local title company works.
+- [Sell a house behind on property taxes in Houston](https://hearthacre.netlify.app/sell-house-behind-on-taxes-houston.html): Behind on property taxes on a Houston or Harris County house? Learn how a sale can pay the taxes at closing, and get a written cash offer, as is.
+- [Sell a house facing foreclosure in Texas](https://hearthacre.netlify.app/sell-house-foreclosure-texas.html): Got a foreclosure notice in Texas? Understand the timeline, your options, and how a fast as-is cash sale can pay the lender and put money in your pocket.
+- [Sell a rental house with tenants in Houston](https://hearthacre.netlify.app/sell-rental-house-with-tenants-houston.html): Tired of being a landlord? Sell your Houston rental house as is, with the tenants still in it. Written cash offer, no repairs, no showings.
+- [Sell your house in Dallas-Fort Worth](https://hearthacre.netlify.app/dallas-fort-worth-houses.html): Sell your Dallas, Fort Worth or Tarrant or Dallas County house as is for cash. Written offer, no repairs or commissions, a local title company closes on your timeline.
+- [Sell a fire-damaged house in Memphis](https://hearthacre.netlify.app/sell-fire-damaged-house-memphis.html): Fire-damaged house in Memphis or Shelby County? Sell it as is for cash, before or after your insurance claim. Written offer, no repairs, a local closing.
+- [Sell land in San Jacinto County](https://hearthacre.netlify.app/san-jacinto-county-land.html): Sell lots and acreage in San Jacinto County, Texas for cash, as is. Written offer, a local title company closes, no fees to you.
+- [Sell land in Polk County](https://hearthacre.netlify.app/polk-county-land.html): Sell lots and acreage in Polk County, Texas for cash, as is. Written offer, a local title company closes, no fees to you.
+- [Sell land in Grimes County](https://hearthacre.netlify.app/grimes-county-land.html): Sell lots and acreage in Grimes County, Texas for cash, as is. Written offer, a local title company closes, no fees to you.
+- [Sell inherited land in Texas](https://hearthacre.netlify.app/sell-inherited-land-texas.html): Inherited land or acreage in Texas? Plain answers on heirs, probate, back taxes and how a written cash offer and a local title company closing works.
+- [Land offer form](https://hearthacre.netlify.app/land-offer.html): a short form for lots and acreage in Texas
