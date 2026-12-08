@@ -1080,3 +1080,4 @@ main a[href^="mailto:"]{overflow-wrap:anywhere}
 .x-note small{font:700 11.5px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--ember2)}.x-note b{font:400 24px/1.2 var(--serif);color:var(--pine)}.x-note p{margin:0;color:var(--ink2);line-height:1.65}
 @media(max-width:900px){.x-glance{grid-template-columns:1fr 1fr}.x-glance>div{border-left:0;border-top:1px solid rgba(243,235,221,.14);padding:20px 22px}.x-glance>div:nth-child(-n+2){border-top:0}.x-duo{grid-template-columns:1fr}.x-msteps li:not(:last-child):after{left:38px}}
 @media(prefers-reduced-motion:reduce){.x-facts2>div,.x-others a{transition:none}}
+@media(max-width:700px){.x-shero .bg{background-image:var(--m)!important}}
