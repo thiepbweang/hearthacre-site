@@ -28,7 +28,7 @@
  <h1 class="x-h1sub">Book a call or a video walkthrough.</h1>
  <p class="x-lede">Two ways to start. Neither one commits you to anything.</p>
  <div class="x-bookopts">
-  <a class="x-bookopt" id="opt-call" href="#call"><small>15 minutes</small><b>Phone call</b><span>Pick a day and time. Thiep calls you then. No texts.</span><i>Pick a time below <em aria-hidden="true">&darr;</em></i></a>
+  <a class="x-bookopt" id="opt-call" href="#call"><small>15 minutes</small><b>Phone call</b><span>Pick a day and time. Thiep texts or emails you to confirm, then calls you.</span><i>Pick a time below <em aria-hidden="true">&darr;</em></i></a>
   <a class="x-bookopt" id="opt-video" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2C4FbECRCxpdXcLfS-ZB-AIjnsZOc_wJasEbG3u9xP2TXT-FCHi1SOdl2EU3ahB-eqiyxtremK" target="_blank" rel="noopener"><small>30 minutes</small><b>Video walkthrough</b><span>Show us the property on a Google Meet from your phone. The link comes to your email.</span><i>Open the calendar <em aria-hidden="true">&nearr;</em></i></a>
  </div>
  <div class="x-forms">
@@ -36,11 +36,11 @@
     <h2>Book a 15-minute call</h2>
     <form class="form" name="call" method="POST" action="thanks.html?call=1" data-netlify="true" netlify-honeypot="bot-field" data-steps="2">
       <input type="hidden" name="form-name" value="call">
-      <input type="hidden" name="consent_version" value="Hearth Acre consent v4 2026-12-15 (call or email, no texts)">
-      <input type="hidden" name="consent_contact" value="yes: agreed by sending (call or email, no texts)">
+      <input type="hidden" name="consent_version" value="Hearth Acre consent v5 2026-12-15 (call or text, one to one, reply STOP)">
+      <input type="hidden" name="consent_contact" value="yes: agreed by sending (call or text)">
       <input type="hidden" name="submitted_at" value="">
       <p class="hp"><label>Leave this empty <input name="bot-field"></label></p>
-      <p class="lead">Pick a day and a time (Texas time). Thiep calls you at that time. If it no longer works, he calls once to set a new one. No obligation.</p>
+      <p class="lead">Pick a day and a time (Texas time). Thiep texts or emails you to confirm, then calls you at that time. If it no longer works, he reaches out once to set a new one. No obligation.</p>
       <div class="prog" aria-hidden="true"><i class="on"></i><i></i></div>
       <fieldset data-step="1">
         <div class="q"><span class="lab">Day</span><div class="chips callDays"></div></div>
@@ -53,7 +53,7 @@
         <div class="row2"><div class="q"><label for="c_phone">Phone</label><input type="tel" id="c_phone" name="phone" autocomplete="tel" required pattern="\+?1?[\s.\-]?\(?[2-9][0-9]{2}\)?[\s.\-]?[0-9]{3}[\s.\-]?[0-9]{4}" title="A 10-digit US phone number" inputmode="tel"></div>
           <div class="q"><label for="c_prop">Property or area <span class="opt">(optional)</span></label><input type="text" id="c_prop" name="property"></div></div>
       </fieldset>
-      <p class="x-agree">By sending this, you agree I can call or email you about your property. I don't send texts.</p>
+      <p class="x-agree">By sending this, you agree I can call or text you at this number about your property. Message and data rates may apply. Reply STOP to opt out.</p>
       <p class="x-agree">Hearth Acre Investments buys as a principal, not as a real estate agent. I may buy the property myself or assign my contract to another buyer; if so, I tell you in writing before you sign.</p>
       <div class="err" role="alert"></div>
       <div class="nav"><button type="button" class="back">Back</button><button type="submit" class="go">Request this time</button></div>
@@ -64,7 +64,7 @@
 <footer class="x-foot"><div class="x-wrap">
  <div class="x-ft-top">
   <div class="x-ft-brand"><img class="word" src="img/wordmark-light.svg" alt="Hearth Acre Investments" width="720" height="171"><p>Right now I buy inherited and as-is houses in <a href="houston-houses.html">Houston and Harris County, Texas</a>. Also on this site: <a href="tennessee-houses.html">Memphis houses</a> and <a href="texas-land.html">Texas land</a>.</p></div>
-  <div class="x-ft-contact"><a href="tel:+17139791939">(713) 979-1939</a><a href="mailto:hearthacreinvestments@gmail.com">hearthacreinvestments@gmail.com</a><span>Calls 9 AM to 9 PM Central, noon to 9 PM Sunday. No texts.</span></div>
+  <div class="x-ft-contact"><a href="tel:+17139791939">(713) 979-1939</a><a href="mailto:hearthacreinvestments@gmail.com">hearthacreinvestments@gmail.com</a><span>Call or text, 9 AM to 9 PM Central, noon to 9 PM Sunday</span></div>
  </div>
  <nav class="x-ft-nav" aria-label="Footer"><a href="how-it-works.html">How it works</a><a href="where-we-buy.html">Where we buy</a><a href="reasons-to-sell.html" class="x-ft-wide">Reasons to sell</a><a href="why-direct.html" class="x-ft-wide">Why sell direct</a><a href="about.html" class="x-ft-wide">About</a><a href="faq.html">FAQ</a><a href="guides.html">Guides</a><a href="investors.html">Investors</a><a href="luxury.html">High-value homes</a><a href="book.html">Book a call</a><a href="privacy.html">Privacy</a></nav>
  <p class="x-disc">Hearth Acre Investments buys as a principal, not as a real estate agent. I may buy the property myself or assign my contract to another buyer; if so, I tell you in writing before you sign.</p>
@@ -94,7 +94,7 @@ var CALL_SLOTS=["12:15 PM", "12:30 PM", "12:45 PM", "1:00 PM", "1:15 PM", "1:30 
 (function(){
   document.documentElement.className+=" js";
   var c=document.getElementById("contact"), h="";
-  if(HEARTHACRE.phone){ var p=HEARTHACRE.phone.replace(/[^\d+]/g,""); h+='<a href="tel:'+p+'">Call</a>'; }
+  if(HEARTHACRE.phone){ var p=HEARTHACRE.phone.replace(/[^\d+]/g,""); h+='<a href="tel:'+p+'">Call</a><a href="sms:'+p+'">Text</a>'; }
   if(HEARTHACRE.email) h+='<a href="mailto:'+HEARTHACRE.email+'">Email</a>';
   if(c){ c.innerHTML=h; if(!h) c.remove(); }
   document.querySelectorAll("form[data-steps]").forEach(function(f){

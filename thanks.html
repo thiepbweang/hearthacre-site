@@ -28,9 +28,9 @@
 <div class="x-thanksicon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.5 12.6l3.7 3.7 7.4-8.1"/></svg></div>
 <div class="x-kick">Received</div>
 <h1 id="t">Got it. Thank you.</h1>
-<p id="m">I'll call you within one business day from (713) 979-1939, between 9 AM and 9 PM Central.</p>
+<p id="m">I'll call or text you within one business day from (713) 979-1939, between 9 AM and 9 PM Central.</p>
 <ol class="x-rsteps" id="next" style="text-align:left;max-width:520px;margin:18px auto 24px">
- <li>I call you from (713) 979-1939 within one business day, between 9 AM and 9 PM Central (noon to 9 PM on Sunday). Save the number so you know it's me. I don't send texts.</li>
+ <li>I call or text you from (713) 979-1939 within one business day, between 9 AM and 9 PM Central (noon to 9 PM on Sunday). Save the number so you know it's me. Reply STOP anytime to stop texts.</li>
  <li>On the call I ask a few questions about the house. If photos or a short video call would help, I'll say so.</li>
  <li>Your written offer follows, usually within 1 to 4 days. Nothing happens unless you sign. Before you sign, I tell you in writing that I may buy it myself or assign my contract to another buyer.</li>
 </ol>
@@ -41,14 +41,14 @@
 var BOOKING=""; /* same link as index.html HEARTHACRE.booking */
 var bk=document.getElementById("bk"); if(BOOKING){ bk.href=BOOKING; bk.target="_blank"; bk.rel="noopener"; } if(/call=1|notify=1/.test(location.search)) bk.style.display="none";
 if(/notify=1/.test(location.search)){ document.getElementById("t").textContent="You are on the list."; document.getElementById("m").textContent="I'll email you once if that market opens. Ask by email to be removed any time."; document.getElementById("next").style.display="none"; } else
-if(/call=1/.test(location.search)){ document.getElementById("t").textContent="Time requested."; document.getElementById("m").textContent="I'll call you at the time you picked, from (713) 979-1939. If that time no longer works for me, I'll call once to set a new one. I don't send texts."; document.getElementById("next").style.display="none"; }
-else if(/list=1/.test(location.search)){ document.getElementById("t").textContent="You're on the list."; document.getElementById("m").textContent="When I have a signed contract that fits your buy box, you hear first by email or a call. I don't send texts. Ask by email anytime to be removed."; document.getElementById("next").style.display="none"; document.getElementById("fine").style.display="none"; }
-else if(/jv=1/.test(location.search)){ document.getElementById("t").textContent="Deal received."; document.getElementById("m").textContent="I'll call or email you within one business day about the deal and the HA-JV-1 agreement. No address or seller details are shared until it is signed."; document.getElementById("next").style.display="none"; document.getElementById("fine").style.display="none"; bk.style.display="none"; }
+if(/call=1/.test(location.search)){ document.getElementById("t").textContent="Time requested."; document.getElementById("m").textContent="I'll text or email you to confirm, then call you at the time you picked, from (713) 979-1939. If that time no longer works for me, I'll reach out once to set a new one. Reply STOP anytime to stop texts."; document.getElementById("next").style.display="none"; }
+else if(/list=1/.test(location.search)){ document.getElementById("t").textContent="You're on the list."; document.getElementById("m").textContent="When I have a signed contract that fits your buy box, you hear first by email, call or text. Reply STOP to any text, or ask by email anytime to be removed."; document.getElementById("next").style.display="none"; document.getElementById("fine").style.display="none"; }
+else if(/jv=1/.test(location.search)){ document.getElementById("t").textContent="Deal received."; document.getElementById("m").textContent="I'll call, text or email you within one business day about the deal and the HA-JV-1 agreement. No address or seller details are shared until it is signed."; document.getElementById("next").style.display="none"; document.getElementById("fine").style.display="none"; bk.style.display="none"; }
 </script>
 <footer class="x-foot"><div class="x-wrap">
  <div class="x-ft-top">
   <div class="x-ft-brand"><img class="word" src="img/wordmark-light.svg" alt="Hearth Acre Investments" width="720" height="171"><p>Right now I buy inherited and as-is houses in <a href="houston-houses.html">Houston and Harris County, Texas</a>. Also on this site: <a href="tennessee-houses.html">Memphis houses</a> and <a href="texas-land.html">Texas land</a>.</p></div>
-  <div class="x-ft-contact"><a href="tel:+17139791939">(713) 979-1939</a><a href="mailto:hearthacreinvestments@gmail.com">hearthacreinvestments@gmail.com</a><span>Calls 9 AM to 9 PM Central, noon to 9 PM Sunday. No texts.</span></div>
+  <div class="x-ft-contact"><a href="tel:+17139791939">(713) 979-1939</a><a href="mailto:hearthacreinvestments@gmail.com">hearthacreinvestments@gmail.com</a><span>Call or text, 9 AM to 9 PM Central, noon to 9 PM Sunday</span></div>
  </div>
  <nav class="x-ft-nav" aria-label="Footer"><a href="how-it-works.html">How it works</a><a href="where-we-buy.html">Where we buy</a><a href="reasons-to-sell.html" class="x-ft-wide">Reasons to sell</a><a href="why-direct.html" class="x-ft-wide">Why sell direct</a><a href="about.html" class="x-ft-wide">About</a><a href="faq.html">FAQ</a><a href="guides.html">Guides</a><a href="investors.html">Investors</a><a href="luxury.html">High-value homes</a><a href="book.html">Book a call</a><a href="privacy.html">Privacy</a></nav>
  <p class="x-disc">Hearth Acre Investments buys as a principal, not as a real estate agent. I may buy the property myself or assign my contract to another buyer; if so, I tell you in writing before you sign.</p>

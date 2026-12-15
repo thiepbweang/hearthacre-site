@@ -32,7 +32,7 @@
  <h1>Inherited a house in Houston? Sell it <em>as is</em>, on your timeline.</h1>
  <p>I'm Thiep. I make written cash offers on inherited and as-is houses in Houston and Harris County. No repairs, no clean-out, no agent commissions. A local title company handles the paperwork and pays you.</p>
  <form class="x-quick" id="quick" novalidate><input id="q_addr" aria-label="Property address" placeholder="Property address" autocomplete="street-address" enterkeyhint="go"><button class="x-btn pri" type="submit">Get my cash offer</button></form>
- <p class="x-quick-alt">Takes about 2 minutes. No obligation. Prefer to talk? Call <a href="tel:+17139791939">(713) 979-1939</a>. <a class="x-qa-guide" href="sell-inherited-house-harris-county.html">How selling an inherited house works in Harris County</a></p>
+ <p class="x-quick-alt">Takes about 2 minutes. No obligation. Prefer to talk? Call or <a href="sms:+17139791939">text (713) 979-1939</a>. <a class="x-qa-guide" href="sell-inherited-house-harris-county.html">How selling an inherited house works in Harris County</a></p>
  <div class="x-facts"><div><b>Any condition</b><span>We buy as is</span></div><div><b>$0</b><span>Commissions or fees to you</span></div><div><b>Your date</b><span>Close fast or wait for you</span></div><div><b>Title company</b><span>Holds the money and closes</span></div></div>
 </div></header>
 
@@ -63,7 +63,7 @@
  <h2 class="x-h2 reveal">Four steps from your address to closing day.</h2>
  <p class="x-lede reveal">No repairs, no open houses, no fees to you. You see a written number before you decide anything.</p>
  <ol class="x-hsteps">
-  <li class="reveal"><small>Day 1</small><b>Tell us about it</b><span>The address or parcel number and a few quick answers. Photos help but are optional. Form or call.</span></li>
+  <li class="reveal"><small>Day 1</small><b>Tell us about it</b><span>The address or parcel number and a few quick answers. Photos help but are optional. Form, text or call.</span></li>
   <li class="reveal"><small>Days 1 to 4</small><b>Your written offer</b><span>I call you within one business day, check recent sales nearby, and email a clear cash number and the agreement. Saying no ends it.</span></li>
   <li class="reveal"><small>When you are ready</small><b>Sign and pick the date</b><span>You get a plain-English assignment disclosure first. If the buyer or an inspector needs to see it, that is one visit at a time you pick.</span></li>
   <li class="reveal"><small>Closing day</small><b>The title company pays you</b><span>A local title company clears any mortgage, liens or back taxes from the sale money and wires you the rest.</span></li>
@@ -142,14 +142,14 @@ if(/[?&]start=investor/.test(location.search)||location.hash==="#jv-form"||locat
  <div class="x-kick" style="color:#F2C9B6">No obligation</div>
  <h2>Find out what your property is worth to a direct buyer.</h2>
  <p style="opacity:.88;font-size:18px;margin:0 0 30px">Two minutes, a written number, and you decide.</p>
- <div class="x-cta"><a class="x-btn pri" href="offer.html">Get my written offer</a><a class="x-btn ghost" href="tel:+17139791939">Call (713) 979-1939</a></div>
+ <div class="x-cta"><a class="x-btn pri" href="offer.html">Get my written offer</a><a class="x-btn ghost" href="sms:+17139791939">Text us</a></div>
 </div></div>
 
 </main>
 <footer class="x-foot"><div class="x-wrap">
  <div class="x-ft-top">
   <div class="x-ft-brand"><img class="word" src="img/wordmark-light.svg" alt="Hearth Acre Investments" width="720" height="171"><p>Right now I buy inherited and as-is houses in <a href="houston-houses.html">Houston and Harris County, Texas</a>. Also on this site: <a href="tennessee-houses.html">Memphis houses</a> and <a href="texas-land.html">Texas land</a>.</p></div>
-  <div class="x-ft-contact"><a href="tel:+17139791939">(713) 979-1939</a><a href="mailto:hearthacreinvestments@gmail.com">hearthacreinvestments@gmail.com</a><span>Calls 9 AM to 9 PM Central, noon to 9 PM Sunday. No texts.</span></div>
+  <div class="x-ft-contact"><a href="tel:+17139791939">(713) 979-1939</a><a href="mailto:hearthacreinvestments@gmail.com">hearthacreinvestments@gmail.com</a><span>Call or text, 9 AM to 9 PM Central, noon to 9 PM Sunday</span></div>
  </div>
  <nav class="x-ft-nav" aria-label="Footer"><a href="how-it-works.html">How it works</a><a href="where-we-buy.html">Where we buy</a><a href="reasons-to-sell.html" class="x-ft-wide">Reasons to sell</a><a href="why-direct.html" class="x-ft-wide">Why sell direct</a><a href="about.html" class="x-ft-wide">About</a><a href="faq.html">FAQ</a><a href="guides.html">Guides</a><a href="investors.html">Investors</a><a href="luxury.html">High-value homes</a><a href="book.html">Book a call</a><a href="privacy.html">Privacy</a></nav>
  <p class="x-disc">Hearth Acre Investments buys as a principal, not as a real estate agent. I may buy the property myself or assign my contract to another buyer; if so, I tell you in writing before you sign.</p>
@@ -174,7 +174,7 @@ var CALL_SLOTS=["12:15 PM", "12:30 PM", "12:45 PM", "1:00 PM", "1:15 PM", "1:30 
 (function(){
   document.documentElement.className+=" js";
   var c=document.getElementById("contact"), h="";
-  if(HEARTHACRE.phone){ var p=HEARTHACRE.phone.replace(/[^\d+]/g,""); h+='<a href="tel:'+p+'">Call</a>'; }
+  if(HEARTHACRE.phone){ var p=HEARTHACRE.phone.replace(/[^\d+]/g,""); h+='<a href="tel:'+p+'">Call</a><a href="sms:'+p+'">Text</a>'; }
   if(HEARTHACRE.email) h+='<a href="mailto:'+HEARTHACRE.email+'">Email</a>';
   if(c){ c.innerHTML=h; if(!h) c.remove(); }
   document.querySelectorAll("form[data-steps]").forEach(function(f){

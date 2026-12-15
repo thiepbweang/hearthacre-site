@@ -1,12 +1,12 @@
 /* Hearth Acre assistant: a free, self-contained helper that answers common seller
-   questions from the site's own answers and hands off to the offer form or a call. No texting: Thiep does not send texts.
+   questions from the site's own answers and hands off to the offer form, a call or a text. Texts are sent one to one by Thiep, never automated.
    No third-party service, no data leaves the page unless the visitor opens the form. */
 (function(){
 if(window.HAChat||/thanks|privacy/.test(location.pathname))return;
-var PHONE="(713) 979-1939",TEL="tel:+17139791939",MAIL="hearthacreinvestments@gmail.com";
+var PHONE="(713) 979-1939",TEL="tel:+17139791939",SMS="sms:+17139791939",MAIL="hearthacreinvestments@gmail.com";
 var BOOK="book.html",OFFER="offer.html";
 function A(t,acts){return{t:t,a:acts||[]}}
-var GO={o:["Get my cash offer",OFFER],c:["Book a 15-minute call",BOOK],v:["Book a video walkthrough",BOOK+"?type=video"],p:["Call "+PHONE,TEL],h:["See how it works","how-it-works.html"],w:["Where we buy","where-we-buy.html"],f:["All questions","faq.html"],i:["Investor page","investors.html"],l:["Older homes in high-value areas","luxury.html"]};
+var GO={o:["Get my cash offer",OFFER],c:["Book a 15-minute call",BOOK],v:["Book a video walkthrough",BOOK+"?type=video"],t:["Text "+PHONE,SMS],p:["Call "+PHONE,TEL],h:["See how it works","how-it-works.html"],w:["Where we buy","where-we-buy.html"],f:["All questions","faq.html"],i:["Investor page","investors.html"],l:["Older homes in high-value areas","luxury.html"]};
 var KB=[
  {k:["licensed","license","realtor","agent","broker"],r:A("No. I'm not a real estate agent or broker. I buy as a principal. I may buy the property myself or assign my contract to another buyer, and if so, I tell you in writing before you sign.",["f","o"])},
  {k:["scam","legit","legitimate","trust","is this real","fraud"],r:A("Fair question. You never pay me anything. The money and the deed go through a licensed Texas title company, not through me. You can have an attorney or agent read the agreement first, and you can see a sample offer before you start.",[["See a sample offer","sample-offer.html"],"p"])},
@@ -25,8 +25,8 @@ var KB=[
  {k:["price","worth","value","how much","will you pay","pay for","offer amount","calculate","fair"],r:A("We look at recent sales of similar homes nearby, then take off the cost of repairs and the costs of reselling. The number comes in writing with no obligation, so you can compare it with any other option.",["o","c"])},
  {k:["obligat","commit","pressure","sign","cancel","back out"],r:A("There is no obligation. Getting an offer commits you to nothing, and nothing happens until you sign.",["o"])},
  {k:["info","privacy","data","sell my","spam"],r:A("We use your details only to talk with you about your property. We never sell them.",["o"])},
- {k:["person","human","call","talk","phone","speak","someone"],r:A("Happy to talk. Call "+PHONE+" (9 AM to 9 PM Central), or book a 15-minute call or a video walkthrough at a time you choose.",["p","c","v"])},
- {k:["email","mail","contact"],r:A("You can email "+MAIL+", call "+PHONE+", or book a call. I don't send texts.",["p","c"])},
+ {k:["person","human","call","talk","phone","speak","someone"],r:A("Happy to talk. You can call or text "+PHONE+" (9 AM to 9 PM Central), or book a 15-minute call or a video walkthrough at a time you choose.",["p","t","c","v"])},
+ {k:["email","mail","contact"],r:A("You can email "+MAIL+", you can call or text "+PHONE+", or book a call.",["p","t","c"])},
  {k:["investor","builder","buyer list","deal","jv","joint venture"],r:A("Investors and builders can join the buyer list on the investor page. I'm new, so the list comes before the deals.",["i"])},
  {k:["photo","picture","pics","upload"],r:A("A few phone photos help us make a firmer offer: the front, the back and roof, and a few rooms as they are. They are optional, and the form shows exactly which ones.",["o","h"])},
  {k:["luxury","teardown","tear down","torn down","rebuild","older home","old house","old home","lot value","high-value","new build","new construction","river oaks","memorial","highland park"],r:A("I can make a written cash offer, as is, on an older home on a valuable lot in Houston. I may buy it myself or assign the contract to a builder, and I tell you that in writing before you sign. A local title company closes. There's more on the high-value homes page.",["l","c","o"])},
@@ -42,7 +42,7 @@ var css=document.createElement("link");css.rel="stylesheet";css.href="css/chat.c
 var btn=document.createElement("button");btn.type="button";btn.className="hc-fab";btn.setAttribute("aria-expanded","false");btn.setAttribute("aria-controls","hc-panel");btn.setAttribute("aria-label","Questions? Chat with Hearth Acre");btn.title="Questions? Get instant answers";
 btn.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.2 3.6c-.5.4-1.3.1-1.3-.6V16A2.5 2.5 0 0 1 4 13.5z"/></svg><span>Questions?</span>';
 var p=document.createElement("div");p.className="hc-panel";p.id="hc-panel";p.hidden=true;p.setAttribute("role","dialog");p.setAttribute("aria-label","Hearth Acre assistant");
-p.innerHTML='<div class="hc-head"><div class="hc-av" aria-hidden="true"><img src="logo.svg" alt=""></div><div><b>Hearth Acre</b><small>Instant answers, or reach Thiep directly</small></div><button type="button" class="hc-x" aria-label="Close"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15"/></svg></button></div><div class="hc-log" aria-live="polite"></div><div class="hc-quick"></div><form class="hc-in"><label class="hc-sr" for="hc-q">Type your question or property address</label><input id="hc-q" autocomplete="off" placeholder="Ask anything, or type your address" enterkeyhint="send"><button type="submit" aria-label="Send"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5.5 15 10l-4.5 4.5"/></svg></button></form><p class="hc-note">Automated answers from our FAQ. For anything specific, call '+PHONE+'.</p>';
+p.innerHTML='<div class="hc-head"><div class="hc-av" aria-hidden="true"><img src="logo.svg" alt=""></div><div><b>Hearth Acre</b><small>Instant answers, or reach Thiep directly</small></div><button type="button" class="hc-x" aria-label="Close"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15"/></svg></button></div><div class="hc-log" aria-live="polite"></div><div class="hc-quick"></div><form class="hc-in"><label class="hc-sr" for="hc-q">Type your question or property address</label><input id="hc-q" autocomplete="off" placeholder="Ask anything, or type your address" enterkeyhint="send"><button type="submit" aria-label="Send"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5.5 15 10l-4.5 4.5"/></svg></button></form><p class="hc-note">Automated answers from our FAQ. For anything specific, call or text '+PHONE+'.</p>';
 document.body.appendChild(btn);document.body.appendChild(p);
 var log=p.querySelector(".hc-log"),quick=p.querySelector(".hc-quick"),inp=p.querySelector("#hc-q");
 function say(who,html,acts){var m=document.createElement("div");m.className="hc-m hc-"+who;m.innerHTML='<div class="hc-b">'+html+'</div>';
@@ -54,7 +54,7 @@ function answer(q){
  if(isAddr(q)){var u=OFFER+"?addr="+encodeURIComponent(q.trim());say("bot","Thanks. I can start your written offer for <b>"+esc(q.trim())+"</b>. The form takes about 2 minutes and the address is already filled in.",[["Start my offer for this address",u],"c"]);return}
  var r=match(q);
  if(r){say("bot",esc(r.t),r.a)}
- else say("bot","Good question. I may not have that one, but Thiep can answer it directly. You can also type your property address to start a written offer.",["p","c"]);
+ else say("bot","Good question. I may not have that one, but Thiep can answer it directly. You can also type your property address to start a written offer.",["p","t","c"]);
  chips(START)}
 var opened=false;
 function open(){p.hidden=false;btn.setAttribute("aria-expanded","true");document.documentElement.classList.add("hc-open");
