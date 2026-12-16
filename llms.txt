@@ -16,7 +16,6 @@
 - Situations: inherited houses and probate, behind on property taxes, facing foreclosure, major repairs needed, tired landlords, unused land
 - Process: seller shares a few photos and answers a short form; Thiep calls within one business day; a written offer follows by email, usually within 1 to 4 days; if the buyer or an inspector needs to see it, one visit at a time the seller picks; a local title company closes on the seller's chosen date
 - Fees: no commissions or listing fees; who pays closing costs is written in the offer before signing
-- Disclosure: Hearth Acre may assign its purchase contract to another buyer, such as a builder, for a fee, and says so in writing (in Texas per Occupations Code 1101.0045; in Tennessee per its 2025 wholesaling law). The seller's price stays the contract price.
 
 ## Pages
 
@@ -32,7 +31,7 @@
 - [Investors, builders and buyers](https://hearthacre.netlify.app/investors.html)
 - [Book a call or video walkthrough](https://hearthacre.netlify.app/book.html)
 - [Privacy and consent](https://hearthacre.netlify.app/privacy.html)
-- [Sample written offer and assignment disclosure](https://hearthacre.netlify.app/sample-offer.html)
+- [Sample written offer](https://hearthacre.netlify.app/sample-offer.html)
 
 ## Local guides
 
