@@ -1,19 +1,7 @@
-# Hearth Acre Investments site (built from GitHub so build plugins run)
+# Hearth Acre Investments site. Static, no build plugins (each production deploy costs Netlify credits).
 [build]
   publish = "."
   command = "echo static site"
-
-[[plugins]]
-  package = "@netlify/plugin-lighthouse"
-  [plugins.inputs]
-    output_path = "reports/lighthouse.html"
-
-  # Audit the real home page and a market page (the root is only a redirect)
-  [[plugins.inputs.audits]]
-    path = "us.html"
-
-  [[plugins.inputs.audits]]
-    path = "texas-houses.html"
 
 [[headers]]
   for = "/*"

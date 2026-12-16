@@ -1,20 +1,20 @@
 # Hearth Acre Investments
 
-> Hearth Acre Investments is a real estate investor run by Thiep Weang. It makes direct, written cash offers on houses in Texas (Houston and Dallas-Fort Worth first), Memphis, Tennessee (through a local partner) and Billings, Montana, and on land in Liberty County and Southeast Texas, around Memphis (Shelby, Fayette and Tipton counties) and in Flathead County, Montana. It buys as a principal, not as an agent: no commissions, no listing fees, no repairs, and a local title company closes and pays the seller.
+> Hearth Acre Investments is a real estate investor run by Thiep Weang. Right now it makes direct, written cash offers on inherited and as-is houses in Houston and Harris County, Texas. It buys as a principal, not as a real estate agent: it may buy the property itself or assign its contract to another buyer, and says so in writing before the seller signs. No commissions, no listing fees, no repairs, and a local title company closes and pays the seller. It is a new, one-person business and has not closed a deal yet.
 
 ## Key facts
 
 - Business name: Hearth Acre Investments
 - Owner: Thiep Weang, real estate investor
-- Phone and text: (713) 979-1939, 9 AM to 9 PM Central
+- Phone and text: (713) 979-1939, 9 AM to 9 PM Central (noon to 9 PM Sunday)
 - Email: hearthacreinvestments@gmail.com
 - Website: https://hearthacre.netlify.app/us.html
 - Buys: single-family houses in any condition; vacant land and acreage
-- Older homes in high-value neighborhoods: written cash offers, as is, on older homes (usually built before about 1970, on lots of about 7,500 square feet to half an acre) in Houston and Dallas-Fort Worth neighborhoods where builders are putting up new homes that sell for $1 million or more; Hearth Acre connects them with builders who tear down and rebuild. No repairs, a local title company closes, listing agents welcome with their commission respected, and builders and investors can get teardown lots in active new-build areas
+- Older homes on valuable lots in Houston: written cash offers, as is; the contract may be assigned to a builder, disclosed in writing before signing
 - Mailing address: Butte, Montana
-- Areas served: Houston and Harris, Fort Bend, Montgomery and Brazoria counties; Dallas-Fort Worth; the rest of Texas; Liberty County and Southeast Texas land; Memphis and Shelby County, TN through a partner; Billings and Yellowstone County, MT houses; Flathead County, MT land
+- Areas served: Houston and Harris County, Texas (houses). Older pages for other Texas areas, Memphis and Texas land stay online.
 - Situations: inherited houses and probate, behind on property taxes, facing foreclosure, major repairs needed, tired landlords, unused land
-- Process: seller shares a few photos and answers a short form; Hearth Acre sends a written offer by email; one showing at a time the seller picks; a local title company closes on the seller's chosen date
+- Process: seller shares a few photos and answers a short form; Thiep calls within one business day; a written offer follows by email, usually within 1 to 4 days; if the buyer or an inspector needs to see it, one visit at a time the seller picks; a local title company closes on the seller's chosen date
 - Fees: no commissions or listing fees; who pays closing costs is written in the offer before signing
 - Disclosure: Hearth Acre may assign its purchase contract to another buyer, such as a builder, for a fee, and says so in writing (in Texas per Occupations Code 1101.0045; in Tennessee per its 2025 wholesaling law). The seller's price stays the contract price.
 
@@ -23,15 +23,15 @@
 - [Home](https://hearthacre.netlify.app/us.html)
 - [Get a written offer](https://hearthacre.netlify.app/offer.html)
 - [How it works](https://hearthacre.netlify.app/how-it-works.html)
-- [Where we buy](https://hearthacre.netlify.app/where-we-buy.html): [Texas houses](https://hearthacre.netlify.app/texas-houses.html), [Texas land](https://hearthacre.netlify.app/texas-land.html), [Houston houses](https://hearthacre.netlify.app/houston-houses.html), [Liberty County land](https://hearthacre.netlify.app/liberty-county-land.html), [Tennessee houses](https://hearthacre.netlify.app/tennessee-houses.html), [Tennessee land](https://hearthacre.netlify.app/tennessee-land.html), [Montana houses](https://hearthacre.netlify.app/montana-houses.html), [Montana land](https://hearthacre.netlify.app/montana-land.html)
-- [Older homes in high-value neighborhoods (Houston and Dallas-Fort Worth)](https://hearthacre.netlify.app/luxury.html)
+- [Where we buy](https://hearthacre.netlify.app/where-we-buy.html): [Texas houses](https://hearthacre.netlify.app/texas-houses.html), [Texas land](https://hearthacre.netlify.app/texas-land.html), [Houston houses](https://hearthacre.netlify.app/houston-houses.html), [Liberty County land](https://hearthacre.netlify.app/liberty-county-land.html), [Tennessee houses](https://hearthacre.netlify.app/tennessee-houses.html), [Tennessee land](https://hearthacre.netlify.app/tennessee-land.html)
+- [Older homes in high-value neighborhoods (Houston)](https://hearthacre.netlify.app/luxury.html)
 - [Reasons to sell](https://hearthacre.netlify.app/reasons-to-sell.html)
 - [Selling direct vs. listing](https://hearthacre.netlify.app/why-direct.html)
 - [About Thiep Weang](https://hearthacre.netlify.app/about.html)
 - [FAQ](https://hearthacre.netlify.app/faq.html)
 - [Investors, builders and buyers](https://hearthacre.netlify.app/investors.html)
 - [Book a call or video walkthrough](https://hearthacre.netlify.app/book.html)
-- [Privacy and consent](https://hearthacre.netlify.app/privacy)
+- [Privacy and consent](https://hearthacre.netlify.app/privacy.html)
 - [Sample written offer and assignment disclosure](https://hearthacre.netlify.app/sample-offer.html)
 
 ## Local guides
