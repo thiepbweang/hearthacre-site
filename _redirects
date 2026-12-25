@@ -1,2 +1,9 @@
 # Serve the main page at the root with a real 301 (forced, since index.html also exists as a fallback)
 /   /us.html   301!
+# Retired pages (the business is US only). 301 so old links land on the main page.
+/canada.html       /us.html      301!
+/canada            /us.html      301!
+/privacy-ca.html   /privacy.html 301!
+/privacy-ca        /privacy.html 301!
+/thanks-ca.html    /us.html      301!
+/thanks-ca         /us.html      301!
